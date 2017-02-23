@@ -1,3 +1,3 @@
-Its core principle is to define named resources that can be manipulated using a small number of methods. The resources and methods are known as nouns and verbs. With the HTTP protocol, the resource names naturally map to URLs, and methods naturally map to HTTP methods.
+Its core principle is to define named resources that can be manipulated using a small number of methods. The resources and methods are known as nouns and verbs. With the HTTP protocol, the resource names naturally map to URLs and methods naturally map to HTTP methods.
 
-This Style Guide helps you apply resource-oriented design principles to general design, and link references to many common patterns to improve usability and reduce complexity.
+This Guide helps you apply resource-oriented design principles to general design and link reference to many common patterns to improve usability and reduce complexity.
