@@ -1,3 +1,3 @@
-Please open a issue for all comments and errata. This version covers the latest stable release of i/o fun (0.16). If you are using older versions then some of the examples and explanations won't be accurate.
+This guide is a living document and additions to it will be made over time as new style are adopted and approved. In that spirit, it is never going to be complete and there will always be ample room for the art and craft of API design.
 
-The Guide is originally in Python, but also in Lua, and Erlang. We've also translated most of the examples into Julia and Go, contributions in other languages is always welcome.
+Please open a issue for all comments and errata. This version covers the latest stable release of spawn (3.17). If you are using older versions then some of the examples and explanations won't be accurate.
