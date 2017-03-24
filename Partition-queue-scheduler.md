@@ -12,7 +12,7 @@ Finally, it arbitrates contention for resources by managing a queue of pending w
 ## MPI
 Links to instructions for using several varieties of MPI with Slurm are provided.
 
-** Slurm directly launches the tasks and performs initialization of communications (Quadrics MPI, MPICH2, MPICH-GM, MPICH-MX, MVAPICH, MVAPICH2 and some MPICH1 modes).
+-- Slurm directly launches the tasks and performs initialization of communications (Quadrics MPI, MPICH2, MPICH-GM, MPICH-MX, MVAPICH, MVAPICH2 and some MPICH1 modes).
 
 ** Slurm creates a resource allocation for the job and then mpirun launches tasks using Slurm's infrastructure (OpenMPI, LAM/MPI and HP-MPI).
 
