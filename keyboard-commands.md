@@ -1,5 +1,5 @@
 ### i3 
 
-### spider
+### squirrel
 
 ### dmenu
