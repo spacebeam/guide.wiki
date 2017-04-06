@@ -1,3 +1,3 @@
 This guide is a living document and additions to it will be made over time as new style are adopted and approved. In that spirit, it is never going to be complete and there will always be ample room for the art and craft of human design.
 
-Please open a issue for all comments and errata. This version covers the latest stable release of spawn and shaos (3.17). If you are using older versions then some of the examples and explanations won't be accurate.
+Please open a issue for all comments and errata. This version covers the latest stable release of spawn and shaos (4.17). If you are using older versions then some of the examples and explanations won't be accurate.
