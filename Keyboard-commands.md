@@ -3,3 +3,7 @@
 ### squirrel
 
 ### dmenu
+
+### broodwar
+
+### ioquake3
