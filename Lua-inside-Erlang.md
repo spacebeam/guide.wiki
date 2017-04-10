@@ -1,4 +1,4 @@
-The luerl interpreter runs entirely inside the BEAM VM, however by it self it has no access to any Erlang/OTP functions or modules.
+The luerl interpreter runs entirely inside the BEAM, however by it self it has no access to any Erlang/OTP functions or modules.
 
 This means that the only way to extend the reach of a lua script is by filling the tables in the interpreter state with (lua) functions that can reach over that boundary.
 
