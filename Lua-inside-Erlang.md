@@ -6,6 +6,14 @@ On the most basic level the standard libraries (`luerl_lib_...`) provide some of
 
 That is a good start for basic programs but in the case we use luerl to extend our own program with scripting capabilities we need more. Adding our own functions (that call our own Erlang logic) can be done by using `luerl:set_table/3` with a function as the second argument.
 
+## Luerl and OTP
+
+An OTP application is a number of things. It is a collection of resources, for example Erlang source code, code in other languages and data files, as well as at runtime a set of processes, usually organised as a supervision tree. However applications need not have any processes at runtime, for example the OTP stdlib application is only a collection of Erlang source code and has no processes. All the processes which are started when the erlang system starts are part of the OTP kernel application, even though they use many of the stdlib libraries.
+
+So while Luerl is an application, it is one without any defined processes at runtime. You can start the luerl application but it only creates an empty supervisor. It behaves more like a library than a server. You call the luerl environment to evaluate a Lua expression and it returns an updated environment to use the next time something is to be evaluated. If you want to wrap this with a server it is up to your program to decide whether to do this, and if so how. In this sense Luerl behaves in much the same way as Lua does with C, where C calls Lua when it wants it to do something. This also means that there no problems in having many Luerl environments and no restrictions on how to manage them: you can have servers with one Luerl per server, or perhaps one process managing many Luerls.
+
+So Luerl is an application as that is the OTP way of "packaging" software but it is a library application without any predefined processes in it, like the stdlib application.
+
 ## Functions
 
 Before we go into details how to do that a few words should be lost about how functions are handled in luerl. A Lua function maps to an Erlang function with two arguments:
