@@ -1,10 +1,10 @@
-The luerl interpreter runs entirely inside the BEAM, however by it self it has no access to any Erlang/OTP functions or modules.
+The Luerl interpreter runs entirely inside the BEAM, however by it self it has no access to any Erlang/OTP functions or modules.
 
-This means that the only way to extend the reach of a lua script is by filling the tables in the interpreter state with (lua) functions that can reach over that boundary.
+This means that the only way to extend the reach of a Lua script is by filling the tables in the interpreter state with (Lua) functions that can reach over that boundary.
 
 On the most basic level the standard libraries (`luerl_lib_...`) provide some of those functions. When `luerl:init()` is run to create a new lua-state those libraries get loaded and their functions added to the related tables, `luerl_lib_io` is loaded to `io` and so on.
 
-That is a good start for basic programs but in the case we use luerl to extend our own program with scripting capabilities we need more. Adding our own functions (that call our own Erlang logic) can be done by using `luerl:set_table/3` with a function as the second argument.
+That is a good start for basic programs but in the case we use Luerl to extend our own program with scripting capabilities we need more. Adding our own functions (that call our own Erlang logic) can be done by using `luerl:set_table/3` with a function as the second argument.
 
 ## Luerl and OTP
 
