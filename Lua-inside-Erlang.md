@@ -16,7 +16,7 @@ So Luerl is an application as that is the OTP way of "packaging" software but it
 
 ## Functions
 
-Before we go into details how to do that a few words should be lost about how functions are handled in luerl. A Lua function maps to an Erlang function with two arguments:
+Before we go into details how to do that a few words should be lost about how functions are handled in Luerl. A Lua function maps to an Erlang function with two arguments:
 
 * the list of arguments passed to the Lua function
 * the current state of the Lua interpreter
@@ -51,7 +51,7 @@ We can return a few value types from a function (as each element of the return l
 
 ## Sandboxing
 
-Sometimes we want to do exactly the opposite, not add functionality to what the luerl interpreter can do but remove it. Since, as discussed above, the only way it can access functionality is if it is stored in one of the tables (that reside in the state) restricting functionality is as simple as removing some of the tables.
+Sometimes we want to do exactly the opposite, not add functionality to what the Luerl interpreter can do but remove it. Since, as discussed above, the only way it can access functionality is if it is stored in one of the tables (that reside in the state) restricting functionality is as simple as removing some of the tables.
 
 If we for example we really hate math and want to make sure no mathematical functions are ever called in scripts we run we could do the following:
 
@@ -61,4 +61,4 @@ St1 = luerl:set_table([math], <<"no math for you!">>, St0).
 luerl:eval("return math", St1).
 ```
 
-Of cause this also works with other tables, like `io` or `file` which would prevent a lua script to access files or perform IO-operations (not as fun as forbidding math but in some cases still helpful).
+Of cause this also works with other tables, like `io` or `file` which would prevent a Lua script to access files or perform IO-operations (not as fun as forbidding math but in some cases still helpful).
