@@ -1,22 +1,22 @@
-The luerl interpreter runs entirely inside the erlang VM, however by it self it has no access to any erlang functions or modules.
+The luerl interpreter runs entirely inside the BEAM VM, however by it self it has no access to any Erlang/OTP functions or modules.
 
-This means that the only way to extend the reach of a lua script is by filling the tables in the interpreter state with (lua)functions that can reach over that boundary.
+This means that the only way to extend the reach of a lua script is by filling the tables in the interpreter state with (lua) functions that can reach over that boundary.
 
 On the most basic level the standard libraries (`luerl_lib_...`) provide some of those functions. When `luerl:init()` is run to create a new lua-state those libraries get loaded and their functions added to the related tables, `luerl_lib_io` is loaded to `io` and so on.
 
-That is a good start for basic programs but in the case we use luerl to extend our own program with scripting capabilities we need more. Adding our own functions (that call our own erlang logic) can be done by using `luerl:set_table/3` with a function as the second argument.
+That is a good start for basic programs but in the case we use luerl to extend our own program with scripting capabilities we need more. Adding our own functions (that call our own Erlang logic) can be done by using `luerl:set_table/3` with a function as the second argument.
 
 ## Functions
 
-Before we go into details how to do that a few words should be lost about how functions are handled in luerl. A lua function maps to an erlang function with two arguments:
+Before we go into details how to do that a few words should be lost about how functions are handled in luerl. A Lua function maps to an Erlang function with two arguments:
 
-* the list of arguments passed to the lua function
-* the current state of the lua interpreter
+* the list of arguments passed to the Lua function
+* the current state of the Lua interpreter
 
 It then does it's magic and returns a tuple of two arguments:
 
 * a list of return values
-* the new state of the lua interpreter
+* the new state of the Lua interpreter
 
 So the call:
 
@@ -24,7 +24,7 @@ So the call:
 add(1, 2) # => 3
 ```
 
-would look like this for the erlang code interpreting it:
+would look like this for the Erlang code interpreting it:
 
 ```erlang
 add([1, 2], St) ->
