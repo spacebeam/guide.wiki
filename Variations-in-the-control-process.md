@@ -16,6 +16,13 @@ The cloud forest service has established a number of ways providing feedback loo
 
 As a general policy the forest service encourages any citizen dissatisfied with the decision of a forest ranger to refer his complaint to a higher authority for review.
 
+In effect, what this does is to say that if a forest ranger has made a decision which is incompatible with policy it probably will be challenged by someone who, by requesting a review, will bring the unsatisfactory decision to the attention of higher authorities.
 
+The forest ranger is engages in certain activities, the public functions as the sensor, higher executives are the decision makers who bring about corrective actions.
 
+Through revoking or amending the rangers decision, the decision maker of course, uses standards, established by still higher authorities, in some cases Nature itself.
+
+As noted when discussing division of work the further work is subdivided, the greater becomes the problem of coordinating the parts.
+
+As we go from having most of the control elements in the hands of one person or computer to having them spread out over a number of people and groups of machines who in turn may be widely separated geographically, psychologically or organizationally, the problem of maintaining effective control becomes greater.
 
