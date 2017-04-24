@@ -2,7 +2,9 @@ The control process of an organization can be implemented in a number of ways.
 
 One variation is in the manner in which the elements in the control process are allocated to different organizational members.
 
-A common situation exists when a supervisor gives a worker instructions that tell him what is to be accomplished: ["Make twenty-five HTML widgets of good quality"]
+A common situation exists when a supervisor gives a worker instructions that tell him what is to be accomplished: 
+
+["Make twenty-five javascript widgets of good quality"]
 
 Here the foreman is giving a standard to the worker.
 
