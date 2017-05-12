@@ -2,9 +2,9 @@ Lua is a dynamically typed language. This means that variables do not have types
 
 All values in Lua are first-class values. This means that all values can be stored in variables, passed as arguments to other functions, and returned as results.
 
-There are eight basic types in Luerl: **nil**, **boolean**, **numbers**, **strings**, **functions**, **userdata**, **processes**, and **tables**. 
+There are eight basic types in Luerl: **nil**, **booleans**, **numbers**, **strings**, **functions**, **userdata**, **processes**, and **tables**. 
 
-Nil is the type of the Erlang atom value nil, whose main property is to be different from any other value; it usually represents the absence of a useful value. Boolean is the type of the atom values false and true. Both nil and false make a condition false; any other value makes it true. Number represents floating-point numbers.
+Nil is the type value nil, whose main property is to be different from any other value; it usually represents the absence of a useful value. Boolean is the type of the values false and true. Both nil and false make a condition false; any other value makes it true. Number represents floating-point numbers.
 
 Luerl can call (and manipulate) functions written in Lua and functions written in Erlang.
 
@@ -22,6 +22,6 @@ Like indices, the values of table fields can be of any type. In particular, beca
 
 The indexing of tables follows the definition of raw equality in the language. The expressions a[i] and a[j] denote the same table element if and only if i and j are raw equal (that is, equal without metamethods).
 
-Tables, functions, processes, and (full) userdata values are objects: variables do not actually contain these values, only references to them. Assignment, parameter passing, and function returns always manipulate references to such values; these operations do not imply any kind of copy.
+Tables, functions, processes, and (full) userdata values are closure objects: variables do not actually contain these values, only references to them. Assignment, parameter passing, and function returns always manipulate references to such values; these operations do not imply any kind of copy.
 
 The library function type returns a string describing the type of a given value.
