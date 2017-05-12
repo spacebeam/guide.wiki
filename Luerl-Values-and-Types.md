@@ -2,7 +2,9 @@ Lua is a dynamically typed language. This means that variables do not have types
 
 All values in Lua are first-class values. This means that all values can be stored in variables, passed as arguments to other functions, and returned as results.
 
-There are eight basic types in Luerl: nil, boolean, number, string, function, userdata, process, and table. Nil is the type of the Erlang atom value nil, whose main property is to be different from any other value; it usually represents the absence of a useful value. Boolean is the type of the atom values false and true. Both nil and false make a condition false; any other value makes it true. Number represents floating-point numbers.
+There are eight basic types in Luerl: **nil**, **boolean**, **numbers**, **strings**, **functions**, **userdata**, **processes**, and **tables**. 
+
+Nil is the type of the Erlang atom value nil, whose main property is to be different from any other value; it usually represents the absence of a useful value. Boolean is the type of the atom values false and true. Both nil and false make a condition false; any other value makes it true. Number represents floating-point numbers.
 
 Luerl can call (and manipulate) functions written in Lua and functions written in Erlang.
 
