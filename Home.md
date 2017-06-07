@@ -1,3 +1,3 @@
 This guide is a living document and additions to it will be made over time as new styles are adopted and approved. In that spirit, it is never going to be complete and there will always be ample room for the art and craft of human design.
 
-Please open a issue for all comments and errata. This version covers the latest stable release of https://spawn.ws and SHA/OS (5.17). If you are using older versions then some of the examples and explanations won't be accurate.
+Please open a issue for all errors and comments. This version covers the latest stable release of https://spawn.ws and SHA/OS (5.17). If you are using older versions then some of the examples and explanations won't be accurate.
