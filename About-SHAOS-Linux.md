@@ -4,7 +4,7 @@ Our primary user base is within the open-source high-performance computing commu
 
 **Our Mission**: Driven by [nonsense.ws](https://nonsense.ws) we focus on experimental research facilities, [shaos.ws](https://shaos.ws) provide a workspace environment full of distributed asynchronous message-passing tools.
 
-**Our Goal**: Provide a stable, scalable, extensible, distributed workspace environment for kids of all ages.
+**Our Goal**: Provide a stable, scalable, extensible, distributed environment for kids of all ages.
 
 The SHA/OS Linux distribution, is based up on [Debian](https://www.debian.org/) exa the computer taskbar assistant is build around [i3](https://i3wm.org/docs/) tiling window manager, there is heavly focus on the BEAM Virtual Machine and the over all system it's only possible thanks to the official [high quality](https://github.com/zeromq/chumak) support for [ZeroMQ](http://zeromq.org) within [Erlang/OTP](http://www.erlang.org/) that enables millions of [luerl](https://github.com/rvirding/luerl) Lua processes to communicate with [torch](http://torch.ch), [scikit-learn](http://scikit-learn.org/stable/), [pytorch](http://pytorch.org/) and all the tools that valued eigens.
 
