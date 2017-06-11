@@ -14,4 +14,4 @@ Lua is not only about tables.
 
 Like with tables, Lua itself uses functions for several important constructs in the language.
 
-The use of constructors based on first-class functions helps to make the Lua API simple and general.
+The use of constructors based on functions helps to make the API simple and general.
