@@ -5,8 +5,8 @@ ZeroMQ (also known as ØMQ, 0MQ, or zmq) looks like an embeddable networking lib
 
 - Carries messages across inproc, IPC, TCP, TIPC, multicast.
 
-- Smart patterns like pub-sub, push-pull, and router-dealer.
+- Smart patterns like pub-sub, push-pull, and router-dealer.
 
-- High-speed asynchronous I/O engines, in a tiny library.
+- High-speed asynchronous I/O engines, in a tiny library.
 
-- Backed by a large and active open source community.
+- Backed by a large and active open source community.
