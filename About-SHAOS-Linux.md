@@ -2,7 +2,7 @@ SHA/OS is a [nonsense.ws](https://nonsense.ws) sponsored project.
 
 Our primary user base is within the high-performance computing community. However, our users come from a wide variety of industries.
 
-**Our Mission**: Driven by [nonsense.ws](https://nonsense.ws) we focus on experimental machine learning research, [shaos.ws](https://shaos.ws) provide a workspace environment full of distributed asynchronous message-passing tools.
+**Our Mission**: Driven by [nonsense.ws](https://nonsense.ws) we focus on experimental machine learning research, [shaos.ws](https://shaos.ws) provide a workspace environment full of distributed asynchronous tools.
 
 **Our Goal**: Provide a stable, scalable, extensible, distributed environment for kids of all ages.
 
