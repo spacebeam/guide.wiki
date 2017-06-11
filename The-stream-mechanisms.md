@@ -3,7 +3,7 @@ When things wish to communicate, they must first establish communication. The st
 
 However, these mechanisms, by themselves, do not provide a general way to create channels between them.
 
-Simple extensions, provide new ways of establishing communication. In out system, the traditional UNIX pipe is a cross-connected stream. A generalization of file-system mounting associates a stream with a named file. When the file is opened, operations on the file are operations on the stream. Open files may be passed from one process to another over a pipe.
+Simple extensions provide new ways of establishing communication. In our system, the traditional UNIX pipe is a cross-connected stream. A generalization of file-system mounting associates a stream with a named file. When the file is opened, operations on the file are operations on the stream. Open files may be passed from one process to another over a pipe.
 
 These low-level mechanisms allow construction of flexible and general routines for connecting local and remote processes.
 
