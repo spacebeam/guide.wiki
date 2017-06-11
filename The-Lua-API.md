@@ -1,4 +1,4 @@
-Lua is an embeddable language implemented as a library that offers a clear API for host applications not only an implementation aspect!
+Lua is an embeddable language implemented as a library that offers a clear API for host applications.
 
 Functions are constructs found in most languages, with compatible basic semantics.
 
