@@ -1,6 +1,6 @@
-Lua is an embeddable language implemented as a library that offers a clear API for host applications.
+Lua is an embeddable language implemented as a library that offers a clear API for host applications inside a register-based virtual machine.
 
-Bi-directional host calls Lua and Lua calls host stand-alone interpreter is a client.
+Bi-directional host calls Lua and Lua calls host, stand-alone interpreter is a client.
 
 Functions are constructs found in most languages, with compatible basic semantics.
 
