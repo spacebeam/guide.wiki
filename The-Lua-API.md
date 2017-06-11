@@ -4,7 +4,7 @@ Constructions based on functions are easier to translate between different langu
 
 Modules, OO programming and iterators need no extra features in the Lua API. They are all done with standard mechanisms for tables and functions.
 
-Exception handling and code load go the opposite way: primitives in the API are exported to any Lua.
+Exception handling and code load go the opposite way: primitives in the API are exported to Lua from the base system C, JIT, BEAM.
 
 Lua implementations are based on closures, a closure represents the code of a function plus the environment where the function was defined.
 
