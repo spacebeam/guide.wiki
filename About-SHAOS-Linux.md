@@ -6,7 +6,7 @@ Our primary user base is within the high-performance computing community. Howeve
 
 **Our Goal**: Provide a stable, scalable, extensible, distributed environment for kids of all ages.
 
-The SHA/OS Linux distribution is based up on [Debian](https://www.debian.org/) plus the [nonsense.ws](https://nonsense.ws) cloudforest environment we provide attention to detail enhancements like the **exa** voice assistant in a [tiling window](https://i3wm.org/docs/) user interface, there is heavy focus on integration with the BEAM possible thanks to the official [native](https://github.com/zeromq/chumak) implementation of [ZeroMQ](http://zeromq.org) for [Erlang/OTP](http://www.erlang.org/) that enable millions of [Lua](https://github.com/rvirding/luerl) processes to communicate with [torch](http://torch.ch), [pytorch](http://pytorch.org/), you make it!
+The SHA/OS Linux distribution is based up on [Debian](https://www.debian.org/) plus the [nonsense.ws](https://nonsense.ws) cloud forest environment we provide attention to detail enhancements like the **exa** voice assistant in a [tiling window](https://i3wm.org/docs/) user interface, there is heavy focus on integration with the BEAM possible thanks to the official [native](https://github.com/zeromq/chumak) implementation of [ZeroMQ](http://zeromq.org) for [Erlang/OTP](http://www.erlang.org/) that enable millions of [Lua](https://github.com/rvirding/luerl) processes to communicate with [torch](http://torch.ch), [pytorch](http://pytorch.org/), you make it!
 
 For information about how to get help or get involved see the [Community Wiki](https://github.com/nonsensews/guide/wiki/Community).
 
