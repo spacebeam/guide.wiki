@@ -16,14 +16,4 @@ Distributed Messaging thanks to ZeroMQ.
 
 -  Build any architecture: centralized, distributed, small, or large.
 
-- Connect your code in any language, on any platform.
-
-- Carries messages across inproc, IPC, TCP, TIPC, multicast.
-
-- Smart patterns like pub-sub, push-pull, and router-dealer.
-
-- High-speed asynchronous I/O engines, in a tiny library.
-
-- Backed by a large and active open source community.
-
 Go [Read the guide](http://zguide.zeromq.org/) and [Learn the Basics](http://zguide.zeromq.org/)
