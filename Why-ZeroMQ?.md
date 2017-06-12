@@ -26,4 +26,4 @@ Distributed Messaging thanks to ZeroMQ.
 
 - Backed by a large and active open source community.
 
-Go [Read the guide](http://zguide.zeromq.org/)
+Go [Read the guide](http://zguide.zeromq.org/) and [Learn the Basics](http://zguide.zeromq.org/)
