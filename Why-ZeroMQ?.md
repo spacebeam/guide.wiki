@@ -6,7 +6,7 @@ Distributed Messaging thanks to the ZeroMQ Community.
 
 -  Carries messages across inproc, IPC, TCP, multicast.
 
--  Smart patterns like pub-sub, push-pull, and server-client.
+-  Smart patterns like pub-sub, push-pull, and client-server.
 
 -  High-speed asynchronous I/O engines, in a tiny library.
 
