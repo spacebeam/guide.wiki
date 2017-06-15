@@ -1,4 +1,3 @@
-## Communication processes
 When things wish to communicate, they must first establish communication. The stream mechanism provide a flexible way for processes to conduct an already-begun conversation with devices and with each other: an existing stream connection is named by a file descriptor, and the usual read, write, and I/O control request apply. Processing modules may be inserted dynamically into a stream connection, so network protocols, terminal processing, and device drivers are independent and separate cleanly. 
 
 However, these mechanisms, by themselves, do not provide a general way to create channels between them.
