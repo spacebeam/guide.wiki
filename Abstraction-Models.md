@@ -8,7 +8,7 @@ This selection of some items and ignoring of others is a process of abstraction.
 
 It is the abstracting form a real or if you will empirical situation the tings seemingly most important to deal with.
 
-## Model your challenge
+### Model your challenge
 Taking the abstracted elements, the character with the flat tire begins to connect them into a pattern.
 
 Better yet, he weaves them into a model of the confronting situation, which we can use both to understand his plight and figure out what to do about it.
@@ -27,7 +27,7 @@ We can find out these things by doing them directly by actually handling the tir
 
 By using the model, however, we can make some reasonable predictions about what will occur and thereby accept or reject the choices open to us.
 
-## Overview
+### Overview
 In this process of abstraction and model building we deliberately select a few items, ignore may others, and then place the items chosen in a particular relationship to one another.
 
 In doing so we are intentionally ignoring facts or relationships that can influence the type of situation under study.
