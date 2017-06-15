@@ -8,7 +8,7 @@ These low-level mechanisms allow construction of flexible and general routines f
 
 The work reported here describes convenient ways for programs to establish communication with unrelated processes, on the same or different machines. 
 
-## Streams
+### Streams
 A stream is a full-duplex connection between a process and a device or another process. It consists of several linearly connected processing modules, and is analogous to a Shell pipeline, except that data flows in both directions.
 
 In essence, the stream I/O provides a framework for making file descriptors act in the standard way most programs already expect, while providing a richer underlying behavior, for handling network protocols, or processing the appropriate messages.
