@@ -20,8 +20,6 @@ The use of constructors based on functions helps to make the API simple and gene
 
 About coroutines, there is no coroutines in Luerl but that's on purpose and we know it may seems counter intuitive coming from a solid Lua background.
 
-In the BEAM ecosystem you always want to use processes instead, the VM it's build for handling independent isolated processes that are very small and almost free at creation time and also at context switching.
-
-The main difference between processes and coroutines is that, literally, in a multiprocessor machine a OTP release on the BEAM VM runs several processes concurrently in parallel.
+In the BEAM ecosystem you always want to use processes instead, the VM it's build for handling independent isolated processes that are very small and almost free at creation time and also at context switching. The main difference between processes and coroutines is that, literally, in a multiprocessor machine a OTP release on the BEAM VM runs several processes concurrently in parallel.
 
 Coroutines, on the other hand, runs only one at the time on a single core and this running coroutine only suspends its execution when it explicitly requests to be suspended.
