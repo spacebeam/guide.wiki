@@ -4,7 +4,9 @@ All values in Lua are first-class values. This means that all values can be stor
 
 There are eight basic types in Luerl: **nil**, **booleans**, **numbers**, **strings**, **functions**, **userdata**, **processes**, and **tables**. 
 
-Nil is the type value nil, whose main property is to be different from any other value; it usually represents the absence of a useful value. Boolean is the type of the values false and true. Both nil and false make a condition false; any other value makes it true. Number represents floating-point numbers.
+Nil is the atom type value nil, whose main property is to be different from any other value; it usually represents the absence of a useful value. Boolean is the type of the values false and true. Both nil and false make a condition false; any other value makes it true. 
+
+Number represents floating-point numbers.
 
 Luerl can call (and manipulate) functions written in Lua and functions written in Erlang.
 
