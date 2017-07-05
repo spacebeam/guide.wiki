@@ -16,4 +16,4 @@ Distributed Messaging thanks to the ZeroMQ Community.
 
 -  Build any architecture: centralized, distributed, small, or large.
 
-Go [Read the guide](http://zguide.zeromq.org/) and [Learn the Basics](http://zguide.zeromq.org/)
+Go [Read the guide](http://zguide.zeromq.org/page:all) and [Learn the Basics](http://zguide.zeromq.org/)
