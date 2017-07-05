@@ -1,5 +1,9 @@
 Lua is an embeddable language implemented as a library that offers a clear API for host applications inside a register-based virtual machine.
 
+This ability to be used as a library to exten an application is what makes Lua an extension language. At the same time, a program that uses Lua can register new functions in the Lua environment; such functions are implemented in Erlang (or another language) and can add facilities that cannot be written directly in Lua. This is what makes Lua an extensible language.
+
+These two views of Lua (as extension language and as extensible language) correspond to two kinds of interaction between Erlang and Lua. In the first kind, Erlang has the control and Lua is the library. The Erlang code in this kind of interaction is what we call aplication code. In the second kind, Lua has the control and Erlang is the library. Here, the Erlang code s called library code. Both application code and library code use the same API to communicate with Lua, the so called Luerl API.
+
 Bi-directional host calls Lua and Lua calls host, stand-alone interpreter is a client.
 
 Functions are constructs found in most languages, with compatible basic semantics.
@@ -18,7 +22,7 @@ Like with tables, Lua itself uses functions for several important constructs in 
 
 The use of constructors based on functions helps to make the API simple and general.
 
-About coroutines, there is no coroutines in Luerl but that's on purpose and we know it may seems counter intuitive coming from a solid Lua background.
+There are no coroutines in Luerl but that's on purpose and we know it may seems counter intuitive coming from a solid Lua background.
 
 In this ecosystem you always want to use processes instead, the VM it's build for handling independent isolated processes that are very small and almost free at creation time and context switching. The main difference between processes and coroutines is that, in a multiprocessor machine a OTP release on the BEAM VM runs several processes concurrently in parallel.
 
