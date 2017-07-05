@@ -6,9 +6,7 @@ At the same time, a program that uses Lua can register new functions in the Lua 
 
 These two views of Lua (as extension language and as extensible language) correspond to two kinds of interaction between Erlang and Lua. In the first kind, Erlang has the control and Lua is the library. The Erlang code in this kind of interaction is what we call aplication code. 
 
-In the second kind, Lua has the control and Erlang is the library. Here, the Erlang code is called library code.
-
-Both application code and library code use the same API to communicate with Lua, the so called Luerl API.
+In the second kind, Lua has the control and Erlang is the library. Here, the Erlang code is called library code. Both application code and library code use the same API to communicate with Lua, the so called Luerl API.
 
 Modules, OO programming and iterators need no extra features in the Lua API. They are all done with standard mechanisms for tables and first-class functions with lexical scope.
 
