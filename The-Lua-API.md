@@ -14,8 +14,6 @@ Exception handling and code load go the opposite way: primitives in the API are 
 
 Lua implementations are based on the idea of closures, a closure represents the code of a function plus the environment where the function was defined.
 
-A closure may point to values in different Lua VM stacks. Lua is not only about tables.
-
 Like with tables, Lua itself uses functions for several important constructs in the language.
 
 The use of constructors based on functions helps to make the API simple and general.
