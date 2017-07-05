@@ -2,8 +2,6 @@ ZeroMQ (also known as ØMQ, 0MQ, or zmq) looks like an embeddable networking lib
 
 Distributed Messaging thanks to the ZeroMQ Community.
 
--  Connect your code in any language, on any platform.
-
 -  Carries messages across inproc, IPC, TCP, multicast.
 
 -  Smart patterns like pub-sub, push-pull, and client-server.
@@ -11,9 +9,5 @@ Distributed Messaging thanks to the ZeroMQ Community.
 -  High-speed asynchronous I/O engines, in a tiny library.
 
 -  Backed by a large and active open source community.
-
--  Supports every modern language and platform.
-
--  Build any architecture: centralized, distributed, small, or large.
 
 Go [Read the guide](http://zguide.zeromq.org/page:all) and [Learn the Basics](http://zguide.zeromq.org/)
