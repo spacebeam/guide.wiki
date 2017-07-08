@@ -1,2 +1,1 @@
-# prepare to fight
 Terran, Zerg, Protoss bots they employ game simulation inside the BEAM Erlang/OTP VM communicating by message-passing with TorchCraft using the great support for ZMQ within the Erlang ecosystem, the unit logic is on Lua our goal is full integration with Torch enabled by ZMQ within Luerl a complete Lua language for the BEAM ecosystem.
