@@ -8,7 +8,7 @@ Distributed Messaging thanks to the ZeroMQ Community.
 
 -  Resource Property
 
--  High-speed asynchronous I/O engines, in a tiny library.
+-  High-speed asynchronous I/O engines, in a tiny library.
 
 -  Backed by a large and active open source community.
 
