@@ -4,7 +4,7 @@ Distributed Messaging thanks to the ZeroMQ Community.
 
 -  Carries messages across inproc, IPC, TCP, multicast.
 
--  Smart patterns like pub-sub, push-pull, and client-server.
+-  Smart patterns like pub-sub, push-pull, and request-reply.
 
 -  Resource Property (NEW in ZMTP 3.1!)
 
