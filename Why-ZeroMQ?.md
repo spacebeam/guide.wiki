@@ -6,7 +6,7 @@ Distributed Messaging thanks to the ZeroMQ Community.
 
 -  Smart patterns like pub-sub, push-pull, and client-server.
 
--  Resource Property
+-  Resource Property (NEW in ZMTP 3.1!)
 
 -  High-speed asynchronous I/O engines, in a tiny library.
 
