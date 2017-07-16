@@ -2,7 +2,7 @@ ZeroMQ (also known as ØMQ, 0MQ, or zmq) looks like an embeddable networking lib
 
 Distributed Messaging thanks to the ZeroMQ Community.
 
--  Carries messages across inproc, IPC, TCP, multicast.
+-  Carries messages across inproc, IPC, TCP, multicast.
 
 -  Smart patterns like pub-sub, push-pull, and client-server.
 
@@ -10,6 +10,6 @@ Distributed Messaging thanks to the ZeroMQ Community.
 
 -  High-speed asynchronous I/O engines, in a tiny library.
 
--  Backed by a large and active open source community.
+-  Backed by a large and active open source community.
 
 Go [Read the guide](http://zguide.zeromq.org/page:all) and [Learn the Basics](http://zguide.zeromq.org/)
