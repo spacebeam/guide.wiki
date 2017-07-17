@@ -2,7 +2,7 @@ ZeroMQ (also known as ØMQ, 0MQ, or zmq) looks like an embeddable networking lib
 
 Its asynchronous I/O model gives you scalable multicore applications, built as asynchronous message-processing tasks.
 
-You can connect sockets N-to-N with patterns like fan-out, pub-sub, task distribution, request-reply, server-client and the new starting on ZMTP 3.1 resource property.
+You can connect sockets N-to-N with patterns like fan-out, pub-sub, task distribution, request-reply and the new starting on [ZMTP](http://zmtp.org/) 3.1 resource property.
 
 
 Distributed Messaging thanks to the ZeroMQ Community.
