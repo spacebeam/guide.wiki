@@ -8,6 +8,6 @@ The Linux distribution is based on [Debian](https://www.debian.org/) plus all co
 
 The other native implementations are libzmq (C++), NetMQ (C#), JeroMQ (Java), libzmtp (C).
 
-This integration enables zillions of [Lua](https://luerl.org) processes inside the BEAM to communicate with [Torch](http://torch.ch), [PyTorch](http://pytorch.org/), [OpenResty](http://openresty.org/), [LÖVE](https://love2d.org), [Tornado](http://www.tornadoweb.org/en/stable/), [Turbo](https://turbo.readthedocs.io/en/latest/) and all the Erlang, Python and Lua friendly multi-paradigm programming language ecosystems.
+This integration enables zillions of [Lua](https://luerl.org) processes inside the BEAM to communicate with [Torch](http://torch.ch), [PyTorch](http://pytorch.org/), [OpenResty](http://openresty.org/), [LÖVE](https://love2d.org), [Tornado](http://www.tornadoweb.org/en/stable/), [Turbo](https://turbo.readthedocs.io/en/latest/) and all the Erlang, Python and Lua friendly multi-paradigm programming language communities and ecosystems.
 
 We make a stable workspace for distributed computing that anyone can use today, at [nonsense.ws](https://nonsense.ws) we put these things together into one unified environment with native support for [Luerl](https://luerl.org) an implementation of Lua written in pure Erlang/OTP for the BEAM ecosystem.
