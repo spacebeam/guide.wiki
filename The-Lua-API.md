@@ -18,7 +18,7 @@ Like with tables, Lua itself uses functions for several important constructs in 
 
 The use of constructors based on functions helps to make the API simple and general.
 
-There are no coroutines in Luerl but that's on purpose and we know it may seems counter intuitive coming from a solid Lua background.
+There are no coroutines in Luerl it may seems counter intuitive coming from a more common Lua background.
 
 In this ecosystem you always want to use processes instead, the BEAM Virtual Machine it's build for handling independent isolated processes that are very small and almost free at creation time and context switching. The main difference between processes and coroutines is that, in a multiprocessor machine a OTP release on the BEAM Virtual Machine runs several processes concurrently in parallel.
 
