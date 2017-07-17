@@ -1,2 +1,3 @@
-**[1](https://shaos.ws)**
-**[2](https://nonsense.ws)**
+**[SHA/OS](https://shaos.ws)**
+
+**[Nonsense Worlds, Inc](https://nonsense.ws)**
