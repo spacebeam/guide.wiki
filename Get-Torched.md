@@ -13,3 +13,5 @@ A summary of core features:
 
 ## Why Torch?
 The goal of Torch is to have maximum flexibility and speed in building your scientific algorithms while making the process extremely simple. Torch comes with a [large ecosystem of community-driven packages](https://github.com/torch/torch7/wiki/Cheatsheet) in machine learning, computer vision, signal processing, parallel processing, image, video, audio and networking among others, and builds on top of the Lua community.
+
+Go Read the [Getting Started](http://torch.ch/docs/getting-started.html) guide and [GitHub repo](https://github.com/torch/torch7).
