@@ -1,4 +1,4 @@
-Our emphasis is on people and computer systems in organizations where managers and supervisors have to make decisions even through their knowledge and concepts may be wrong, inadequate or incomplete.
+Our emphasis is on people and computer systems in organizations where managers and supervisors have to make decisions even through their knowledge and concepts may be wrong, inadequate, inconsistent or incomplete.
 
 As generalizations are made about what takes place in organizations, we shall be talking about the decision processes that organizational members engage in or the sequence of factors which lead to a particular behavior.
 
