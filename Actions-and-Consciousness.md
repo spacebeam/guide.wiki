@@ -1,10 +1,10 @@
-Our emphasis is on people and computer systems in organizations where managers and supervisors have to make decisions even through their knowledge and concepts may be wrong, inadequate, inconsistent or incomplete.
+We emphasis on people and computer systems in organizations where managers and supervisors have to make decisions even through their knowledge and concepts may be wrong, inadequate, inconsistent or incomplete.
 
-As generalizations are made about what takes place in organizations, we shall be talking about the decision processes that organizational members engage in or the sequence of factors which lead to a particular behavior.
+As generalizations are made about what takes place in organizations, we focus on the decision processes that organizational members engage in or the sequence of factors which lead to a particular behavior.
 
-We talk about the possible actions a person may take on receipt of an order from his superior, which he thinks is improper and unwarranted.
+We mean the possible actions a person may take on receipt of an order from his superior, which he thinks is improper and unwarranted.
 
-We talk about choosing amount the courses of accepting the order competently, protesting, protesting and raising an alternative, or leaving the organization.
+People and computers choose amount the courses of accepting the order competently, protesting, protesting and raising an alternative, or crash and leaving the organization.
 
 It sometimes appears as if there were a basic assumption that people consciously bring our all these possibilities and rationally weigh the pros and cons of each.
 
