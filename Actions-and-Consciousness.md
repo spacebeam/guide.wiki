@@ -16,6 +16,6 @@ In saying this the individual indicates that he saw other opportunities and that
 
 The distinction between conscious and unconscious thought are by no means easy to determine, and for our purposes, it is not usually necessary to make them.
 
-Considering the development of the field of Artificial Intelligence at the moment, it seems reasonable to conduct our analysis at the level at which both machines and humans do make decisions, without taking into account whether the choices and decisions processes are conscious or not.
+Considering the development of the field of Artificial Intelligence, it seems reasonable to conduct our analysis at the level at which both machines and humans do make decisions, without taking into account whether the choices and decisions processes are conscious or not.
 
 Several references have been made with the intent of this guide to provide conceptual tools for analysis. As with any other tool models, abstractions and generalizations are useful only when within their limitations.
