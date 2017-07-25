@@ -6,7 +6,7 @@ Simple extensions provide new ways of establishing communication. In our system,
 
 These low-level mechanisms allow construction of flexible and general routines for connecting local and remote processes.
 
-The work reported here describes convenient ways for programs to establish communication with unrelated processes, on the same or different machines. 
+The work reported on streams describes convenient ways for programs to establish communication with unrelated processes, on the same or different machines. 
 
 ### Streams
 A stream is a full-duplex connection between a process and a device or another process. It consists of several linearly connected processing modules, and is analogous to a Shell pipeline, except that data flows in both directions.
