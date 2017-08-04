@@ -1,2 +1,2 @@
 ### Meet the Marian bot
-[spqr](http://spqr.ws) use TorchCraft and the native implementation of the [ZMTP 3.1](https://rfc.zeromq.org/spec:37/ZMTP/) protocol within the Erlang/OTP ecosystem, the game unit logic is on Lua as side effect the goal is full integration between Torch and Luerl.
+[SPQR](http://spqr.ws) TorchCraft and the native implementation of the [ZMTP 3.1](https://rfc.zeromq.org/spec:37/ZMTP/) protocol within the Erlang/OTP ecosystem, the game units logic is on Lua as side effect the goal is full integration between Torch and Luerl.
