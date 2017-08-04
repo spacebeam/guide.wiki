@@ -1,2 +1,2 @@
 ### Meet the Marian bot
-[spqr](http://spqr.ws) employ game simulation inside the BEAM virtual machine communicating by message-passing with TorchCraft using the native implementation of the [ZMTP 3.1](https://rfc.zeromq.org/spec:37/ZMTP/) protocol within the Erlang ecosystem, the game unit logic is on Lua the goal is full integration between Torch and Luerl.
+[spqr](http://spqr.ws) employ game simulation inside the BEAM VM communicating by message-passing with TorchCraft using the native implementation of the [ZMTP 3.1](https://rfc.zeromq.org/spec:37/ZMTP/) protocol within the OTP ecosystem, the game unit logic is on Lua and the bots have a hunger for battle as side effect the goal is full integration between Torch and Luerl.
