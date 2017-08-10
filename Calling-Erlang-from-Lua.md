@@ -1,4 +1,4 @@
-To do this you need to define an interface module written in Erlang with functions you can call from the Lua inside Luerl. 
+To do this you need to define an interface module written in Erlang with functions you can call from the standard Lua language implemented by Luerl.
 
 There is a predefined way of building and loading such a module so it can be reached from Lua through a table like any other Lua function. 
 
