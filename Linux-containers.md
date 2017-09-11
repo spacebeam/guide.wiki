@@ -1,6 +1,6 @@
 Singularity enables [SHA/OS](https://shaos.ws) users to have full control of their environment of whatever host you are on. This includes [HPC](https://en.wikipedia.org/wiki/Supercomputer), resource managers, file systems, GPUs and/or IoT devices, etc.
 
-Singularity containers are used to package entire scientific workflows, software and libraries, and even datasets.
+Containers are used to package entire scientific workflows, software and libraries, and datasets.
 
 Singularity does this by enabling several keys:
 
