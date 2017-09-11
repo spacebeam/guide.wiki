@@ -1,6 +1,6 @@
-Singularity enables users to have full control of their environment. Singularity containers can be used to package entire scientific workflows, software and libraries, and even data
-
 Singularity enables users to have full control of their environment of whatever host you are on. This includes [HPC](https://en.wikipedia.org/wiki/Supercomputer) interconnects, resource managers, file systems, GPUs and/or accelerators, etc.
+
+Singularity containers can be used to package entire scientific workflows, software and libraries, and even data.
 
 Singularity does this by enabling several key facets:
 
