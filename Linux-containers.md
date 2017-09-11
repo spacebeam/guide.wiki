@@ -9,6 +9,8 @@ Singularity does this by enabling several keys:
 - No user contextual changes or root escalation allowed
 - No root owned daemon processes
 
-Did you already invest in Docker? The Singularity software can import your Docker images without having Docker installed or being a superuser. Need to share your code? Put it in a container and your collaborators won’t have to go through the pain of installing missing dependencies. As the user, you are in control of the extent to which your container interacts with its host. There can be seamless integration, or little to no communication at all.
+Did you already invest in Docker? The Singularity software can import your Docker images without having Docker installed or being a superuser. 
+
+Need to share your code? Put it in a container and your collaborators won’t have to go through the pain of installing missing dependencies. As the user, you are in control of the extent to which your container interacts with its host. There can be seamless integration, or little to no communication at all.
 
 Go Read the [Quick Start](http://singularity.lbl.gov/quickstart) and [About](http://singularity.lbl.gov/about)
