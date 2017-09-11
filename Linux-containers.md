@@ -1,4 +1,4 @@
-SHA/OS enables users to have full control of their environment of whatever host you are on. This includes [HPC](https://en.wikipedia.org/wiki/Supercomputer) interconnects, resource managers, file systems, GPUs and/or IoT devices, etc.
+Singularity enables [SHA/OS](https://shaos.ws) users to have full control of their environment of whatever host you are on. This includes [HPC](https://en.wikipedia.org/wiki/Supercomputer) interconnects, resource managers, file systems, GPUs and/or IoT devices, etc.
 
 Singularity containers are used to package entire scientific workflows, software and libraries, and even datasets.
 
