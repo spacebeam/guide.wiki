@@ -15,14 +15,9 @@ in the triangle of model complexity, information contents in the data, and effec
 
 System Identification is the term that has been coined
 by Zadeh (1956) for the model estimation problem for
-dynamic systems in the control community. Two main
-avenues can be seen for the development of the theory and
-methodology (Gevers, 2006): One is the realization avenue,
-that starts from the theory how to realize linear state space
-models from impulse responses, Ho and Kalman (1966),
-followed by Akaike (1976), leading to so-called subspace
-methods, e.g. Larimore (1983) and Van Overschee and
-DeMoor (1996). The other avenue is the prediction-error
+dynamic systems in the control community. 
+
+here we focus on the prediction-error
 approach, more in line with statistical time-series analysis
 and econometrics. This approach and all its basic themes
 were outlined in the pioneering paper Åström and Bohlin
