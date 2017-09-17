@@ -11,14 +11,15 @@ A summary of core features:
 - Fast and efficient GPU support
 - Embeddable, with ports to iOS, Android and FPGA backends
 
+### Why Torch?
+The goal of Torch is to have maximum flexibility and speed in building your scientific algorithms while making the process extremely simple. Torch comes with a [large ecosystem of community-driven packages](https://github.com/torch/torch7/wiki/Cheatsheet) in machine learning, computer vision, signal processing, parallel processing, image, video, audio and networking among others, and builds on top of the Lua community.
+
+Go Read the [Getting Started](http://torch.ch/docs/getting-started.html) guide and [GitHub repo](https://github.com/torch/torch7).
+
+
 ### PyTorch
 PyTorch is a python package that provides two high-level features:
 
 Tensor computation (like numpy) with strong GPU acceleration
 Deep Neural Networks built on a tape-based autograd system
 You can reuse your favorite python packages such as numpy, scipy and Cython to extend PyTorch when needed.
-
-### Why Torch?
-The goal of Torch is to have maximum flexibility and speed in building your scientific algorithms while making the process extremely simple. Torch comes with a [large ecosystem of community-driven packages](https://github.com/torch/torch7/wiki/Cheatsheet) in machine learning, computer vision, signal processing, parallel processing, image, video, audio and networking among others, and builds on top of the Lua community.
-
-Go Read the [Getting Started](http://torch.ch/docs/getting-started.html) guide and [GitHub repo](https://github.com/torch/torch7).
