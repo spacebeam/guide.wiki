@@ -5,7 +5,6 @@ A summary of core features:
 - a powerful N-dimensional array
 - linear algebra routines
 - neural network, and energy-based models
-- numeric optimization routines
 - Fast and efficient GPU support
 - Embeddable, with ports to iOS, Android and FPGA backends
 
