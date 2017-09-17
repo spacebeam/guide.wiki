@@ -5,6 +5,8 @@ ZMQ provides certain basic proxy processes to build a more complex topology with
 ### Forwarder
 Forwarder device is like the pub-sub proxy server. It allows both publishers and subscribers to be moving parts and it self becomes the stable hub for interconnecting them.
 
+![alt text](http://learning-0mq-with-pyzmq.readthedocs.io/en/latest/_images/forwarder.png "Forwarder")
+
 This device collects messages from a set of publishers and forwards these to a set of subscribers.
 
 ### Streamer
