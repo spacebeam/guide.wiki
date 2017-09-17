@@ -1,3 +1,11 @@
+### PyTorch
+PyTorch is a python package that provides two high-level features:
+
+Tensor computation (like numpy) with strong GPU acceleration
+Deep Neural Networks built on a tape-based autograd system
+You can reuse your favorite python packages such as numpy, scipy and Cython to extend PyTorch when needed.
+
+### Torch
 Torch is a scientific computing framework with wide support for machine learning algorithms that puts GPUs first. It is easy to use and efficient, thanks to an easy and fast scripting language, LuaJIT, and an underlying C/CUDA implementation.
 
 A summary of core features:
