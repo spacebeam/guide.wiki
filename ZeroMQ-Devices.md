@@ -11,3 +11,6 @@ This device collects messages from a set of publishers and forwards these to a s
 
 ### Streamer
 Streamer is a device for parallelized pipeline messaging. Acts as a broker that collects tasks from task feeders and supplies them to task workers.
+
+![alt text](http://learning-0mq-with-pyzmq.readthedocs.io/en/latest/_images/streamer.png "Streamer")
+
