@@ -3,8 +3,6 @@ Torch is a scientific computing framework with wide support for machine learning
 A summary of core features:
 
 - a powerful N-dimensional array
-- lots of routines for indexing, slicing, transposing, ...
-- amazing interface to C, via LuaJIT
 - linear algebra routines
 - neural network, and energy-based models
 - numeric optimization routines
@@ -12,8 +10,6 @@ A summary of core features:
 - Embeddable, with ports to iOS, Android and FPGA backends
 
 Torch comes with a [large ecosystem of community-driven packages](https://github.com/torch/torch7/wiki/Cheatsheet) in machine learning, computer vision, signal processing, parallel processing, image, video and audio among others, and builds on top of the Lua community.
-
-Read the [Getting Started](http://torch.ch/docs/getting-started.html) guide and check the [GitHub repo](https://github.com/torch/torch7).
 
 ### PyTorch
 PyTorch is a python package that provides two high-level features:
