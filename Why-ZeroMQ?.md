@@ -1,4 +1,4 @@
-![alt text](http://download.zeromq.org/zeromq-logo.png "0MQ")
+![alt text](http://blog.serverdensity.com/wp-content/uploads/2010/05/0mq.png "0MQ")
 
 ZeroMQ (also known as ØMQ, 0MQ, or zmq) looks like an embeddable networking library but acts like a concurrency framework. It gives you sockets that carry atomic messages across various transports like inter-process and TCP. 
 
