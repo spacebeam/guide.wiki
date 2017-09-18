@@ -1,4 +1,4 @@
-Please ensure that you have luarocks and [singularity](http://singularity.lbl.gov) installed.
+Please ensure that you have [luarocks](https://luarocks.org) and [singularity](http://singularity.lbl.gov) installed.
 
 Run this command:
 
