@@ -7,3 +7,5 @@ It supports procedural, object-oriented, functional, data-driven programming, an
 Being en extension language, Lua has no notion of a "main" program: it only works embedded in a host simple called the embedding program. The host program can invoke functions to execute a piece of Lua code, can write and read Lua variables, and can call Erlang functions by Lua code.
 
 Through the use of Erlang functions, Luerl can be augmented to cope with a wide range of different domains, creating a customized language sharing a syntactical framework.
+
+Check the [About](https://luerl.org/lua-in-erlang.html) and [Community](https://luerl.org/community.html)
