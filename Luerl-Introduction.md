@@ -8,4 +8,4 @@ Being en extension language, Lua has no notion of a "main" program: it only work
 
 Through the use of Erlang functions, Luerl can be augmented to cope with a wide range of different domains, creating a customized language sharing a syntactical framework.
 
-Check the [About](https://luerl.org/lua-in-erlang.html) and [Community](https://luerl.org/community.html)
+Check the [About](https://luerl.org/lua-in-erlang.html) and [Community](https://luerl.org/community.html) pages.
