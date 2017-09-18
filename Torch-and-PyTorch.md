@@ -13,6 +13,11 @@ Torch comes with a [large ecosystem of community-driven packages](https://github
 ### PyTorch
 PyTorch is a python package that provides two high-level features:
 
-Tensor computation (like numpy) with strong GPU acceleration
-Deep Neural Networks built on a tape-based autograd system
+- Tensor computation (like numpy) with strong GPU acceleration
+- Deep Neural Networks built on a tape-based autograd system
+
 You can reuse your favorite python packages such as numpy, scipy and Cython to extend PyTorch when needed.
+
+Usually one uses PyTorch either as:
+- A replacement for numpy to use the power of GPUs.
+- a deep learning research platform that provides maximum flexibility and speed
