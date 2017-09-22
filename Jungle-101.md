@@ -1,1 +1,1 @@
-Tutorial <---- hl universe introduction and style.
+Tutorial <---- hl universe introduction style.
