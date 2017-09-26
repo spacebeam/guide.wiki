@@ -7,3 +7,5 @@ Run this command:
 For help using cube-cli, including a list of commands, run:
 
   `$ cube-cli --help`
+
+All [nonsense](https://nonsense.ws) resources are consumed by the [shaos](https://shaos.ws) cube artifact command line interface.
