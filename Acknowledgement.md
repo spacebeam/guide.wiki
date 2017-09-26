@@ -1,1 +1,1 @@
-This work is dedicated with no particular order to Naum Gabo, Seymour Papert, Niccolò Machiavelli, Ludwig Wittgenstein, Carl Hewitt, Robert Virding, Pieter Hintjens, Marcus Vitruvius, Dennis Ritchie, Epictetus, Sarah Kerrigan, Joseph A. Litterer, Gaius and Julia, Erebus and Nyx.
+This work is dedicated with no particular order to Naum Gabo, Seymour Papert, Niccolò Machiavelli, Ludwig Wittgenstein, Carl Hewitt, Robert Virding, Richard Feynman, Pieter Hintjens, Marcus Vitruvius, Dennis Ritchie, Epictetus, Sarah Kerrigan, Joseph A. Litterer, Ovid,  Gaius and Julia.
