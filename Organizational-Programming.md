@@ -1,4 +1,4 @@
-### The book
+### The book of heuristics
 
 ![alt text](https://pbs.twimg.com/media/DJuJ5xSWsAIxb_8.jpg:small "the book")
 
