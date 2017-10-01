@@ -9,9 +9,13 @@ Erlang.mk is very easy to setup: all that you need to do is to create a folder, 
 For a step by step:
 
 `$ mkdir hello_joe`
+
 `$ cd hello_joe`
+
 `$ curl https://erlang.mk/erlang.mk -o erlang.mk`
+
 `$ echo "include erlang.mk" > Makefile`
+
 `$ make`
 
 From that point onward you can create an src/ folder or start using templates.
