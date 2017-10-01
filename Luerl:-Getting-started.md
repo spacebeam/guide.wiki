@@ -15,7 +15,7 @@ For a step by step:
 
 `$ curl https://erlang.mk/erlang.mk -o erlang.mk`
 
-`$ echo "include erlang.mk" > Makefile`
+`$ echo "DEPS = luerl\ninclude erlang.mk" > Makefile`
 
 `$ make`
 
