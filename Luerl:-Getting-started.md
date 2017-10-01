@@ -1,7 +1,7 @@
 ### How to get Luerl
-Lua is implemented in Luerl as a library to use luerl you first need to embedeed as dependency on your OTP application.
+Lua is implemented in Luerl as a library to use luerl you first need to include the library on your Erlang project as dependency on your OTP application.
 
-For this tutorial we're going to use erlang.mk to setup quickly our Erlang and Luerl environment, build our code and start or stop our release.
+For this tutorial we're going to use erlang.mk to setup quickly our environment, build our code and start or stop our release.
 
 Erlang.mk is very easy to setup: all that you need to do is to create a folder, put Erlang.mk in it, and write a one line Makefile containing:
 
@@ -9,9 +9,9 @@ Erlang.mk is very easy to setup: all that you need to do is to create a folder, 
 
 For a step by step:
 
-`$ mkdir hello_joe`
+`$ mkdir luerl_demo`
 
-`$ cd hello_joe`
+`$ cd luerl_demo`
 
 `$ curl https://erlang.mk/erlang.mk -o erlang.mk`
 
