@@ -1,7 +1,7 @@
-## Getting started from scratch
-
 ### How to get Luerl
-If you already have an application, or you want to have full control over what files will be created, you can setup Erlang.mk manually.
+Lua is implemented in Luerl as a library to use luerl you first need to embedeed as dependency on your OTP application.
+
+For this tutorial we're going to use erlang.mk to setup quickly our Erlang and Luerl environment, build our code and start or stop our release.
 
 Erlang.mk is very easy to setup: all that you need to do is to create a folder, put Erlang.mk in it, and write a one line Makefile containing:
 
