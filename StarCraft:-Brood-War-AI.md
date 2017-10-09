@@ -4,5 +4,5 @@ Thanks to this effort we happily work on side quests building ZeroMQ pipelines a
 
 ![alt text](https://pbs.twimg.com/media/DIGand3XcAE8f1c.jpg:medium "broodwar")
 
-#### Meet the Marian bots
+#### Meet the Marian AI bots
 Go Read the [Quick Start](https://github.com/nonsensews/spqr/wiki) and our current list of [Heuristics](https://github.com/nonsensews/spqr/wiki/Heuristics)
