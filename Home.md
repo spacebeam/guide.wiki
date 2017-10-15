@@ -2,7 +2,7 @@ Our primary user base is within the high-performance computing community. Howeve
 
 **Our Mission**: Driven by [nonsense](https://nonsense.ws) we focus on multi-dimensional research, [shaos](https://shaos.ws) provide a scientific toolkit and workspace environment full of distributed high-availability tools.
 
-**Our Goal**: Provide a distributed open-source AI toolkit and environment for scientists of all ages.
+**Our Goal**: Provide a distributed open-source AI toolkit and workspace environment for scientists of all ages.
 
 The environment is build on top of [Debian](https://www.debian.org/) plus your favorite computer [nonsense](https://nonsense.ws) provided tools like charles the additional semi-autonomous voice assistance inside a [tiling window](https://i3wm.org/docs/) user interface with heavy focus on Python, Lua, Erlang and ZeroMQ. 
 
