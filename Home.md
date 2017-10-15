@@ -4,7 +4,7 @@ Our primary user base is within the high-performance computing community. Howeve
 
 **Our Goal**: Provide a distributed open-source AI toolkit and workspace environment for all ages.
 
-The environment is build on top of [Debian](https://www.debian.org/) plus your favorite computer [nonsense](https://nonsense.ws) provided tools like charles the additional semi-autonomous voice assistance inside a [tiling window](https://i3wm.org/docs/) user interface with heavy focus on Python, Lua, Erlang and ZeroMQ. 
+We build on top of [Debian](https://www.debian.org/) plus your favorite computer [nonsense](https://nonsense.ws)  tools like additional semi-autonomous task scheduler and voice assistant for the best [tiling window](https://i3wm.org/docs/) user interface with heavy focus on Python, Lua, Erlang and ZeroMQ. 
 
 Other native [ZMTP](http://zmtp.org/) implementations are libzmq (C++), NetMQ (C#), JeroMQ (Java), libzmtp (C). You can easily talk to any other ZeroMQ stack on your network. 
 
