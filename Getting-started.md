@@ -4,7 +4,7 @@ Then run this command:
 
 ``luarocks install cube-cli``
 
-Congratulations! now you are all ready, press [start](https://underworld.ws) and have some fun!
+Congratulations! now you are all ready, press [start](https://underworld.ws) and have fun!
 
 For help using cube-cli, including a list of commands, run:
 
