@@ -10,4 +10,4 @@ Through the use of Erlang functions, Luerl can be augmented to cope with a wide 
 
 Luerl is a library, written in clean Erlang/OTP. For more information, click on the [get started](https://github.com/rvirding/luerl/wiki/Getting-started) tutorial. You may also browse the [examples](https://github.com/rvirding/luerl/tree/develop/examples) and learn from the [luerl_demo](https://github.com/nonsensews/luerl_demo) source code.
 
-Check the [About](https://luerl.org/lua-in-erlang.html) and [Community](https://luerl.org/community.html) pages.
+Check also the [About](https://luerl.org/lua-in-erlang.html) and [Community](https://luerl.org/community.html) pages.
