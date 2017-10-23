@@ -1,1 +1,1 @@
-yo!
+An monkey, a building, an automobile, a drone: each is a concrete object and can be easily identified.
