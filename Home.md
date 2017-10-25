@@ -1,6 +1,6 @@
 Nonsense Research is an open-source multidisciplinary laboratory that conducts open research in distributed systems, artificial intelligence and high-performance computing.
 
-Our primary user base is within the high-performance computing community. However, given the fact that every cellphone is a supercomputer these days our power users come from a wide variety of industries.
+Our primary base is within the high-performance computing community. However, given the fact that mostly every mobile device is a supercomputer these days our power users come from a wide variety of industries.
 
 **Our Mission**: Driven by [nonsense](https://nonsense.ws) we focus on multi-dimensional research, [shaos](https://shaos.ws) provide a scientific toolkit and workspace environment full of distributed high-availability tools.
 
