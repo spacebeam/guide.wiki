@@ -8,7 +8,7 @@ Our primary base is within the HPC community. However, given the fact that mostl
 
 We build on top of [Debian](https://www.debian.org/) plus all computer [nonsense](https://nonsense.ws) tools like additional semi-autonomous assistant, custom [tiling window](https://i3wm.org/docs/) user interface and heavy focus on Lua, Erlang and Python.
 
-Other native [ZMTP](http://zmtp.org/) implementations are libzmq (C++), NetMQ (C#), JeroMQ (Java), libzmtp (C). You can easily talk to any other ZeroMQ stack on your network. 
+Other native [ZMTP](http://zmtp.org/) implementations are libzmq (C++), NetMQ (C#), JeroMQ (Java), libzmtp (C). You can easily talk to any other ZeroMQ or a more standard MPI stack on your network. 
 
 This integration enables zillions of [Luerl](https://luerl.org) processes inside the BEAM to communicate with [Torch](http://torch.ch), [PyTorch](http://pytorch.org/), [OpenResty](http://openresty.org/), [LÖVE](https://love2d.org), [Tornado](http://www.tornadoweb.org/en/stable/), [Turbo](https://turbo.readthedocs.io/en/latest/), [Singularity](http://singularity.lbl.gov) and focus around mutualism and balance inside distributed systems of [Lua](https://lua.org), [Erlang](http://erlang.org) and [Python](http://python.org) processes.
 
