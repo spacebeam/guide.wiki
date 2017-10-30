@@ -2,7 +2,7 @@
 
 Our primary base is within the HPC community. However, given the fact that mostly every mobile device is a supercomputer these days our users come from a wide variety of industries.
 
-**Our Mission**: Driven by [nonsense](https://nonsense.ws) we focus on multi-dimensional research providing tools inside a simple workspace environment for work and play.
+**Our Mission**: Driven by [nonsense](https://nonsense.ws) we focus on multi-dimensional research providing tools inside a simple tiling window environment for work, play and science.
 
 **Our Goal**: Provide a distributed open-source AI toolkit and workspace environment for all ages.
 
