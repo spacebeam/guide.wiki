@@ -2,7 +2,7 @@
 
 Our primary base is within the HPC community. However, given the fact that mostly every mobile device is a supercomputer these days our users come from a wide variety of industries.
 
-**Our Mission**: Driven by [nonsense](https://nonsense.ws) we focus on multi-dimensional research, [shaos](https://shaos.ws) provide a scientific toolkit and workspace environment full of distributed high-availability tools.
+**Our Mission**: Driven by [nonsense](https://nonsense.ws) we focus on multi-dimensional research providing tools inside a simple workspace environment for work and play.
 
 **Our Goal**: Provide a distributed open-source AI toolkit and workspace environment for all ages.
 
