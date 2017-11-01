@@ -6,7 +6,7 @@ Our primary base is within the HPC community. However, given the fact that mostl
 
 **Our Goal**: Provide a distributed AI toolkit and workspace environment for machines of all ages.
 
-We build on top of [Debian](https://www.debian.org/) plus all computer [nonsense](https://nonsense.ws) tools like additional semi-autonomous assistant, custom [tiling window](https://i3wm.org/docs/) user interface and heavy focus on Lua, Erlang and Python.
+We build our O/S on top of [Debian](https://www.debian.org/) plus all computer [nonsense](https://nonsense.ws) tools like additional semi-autonomous assistant, custom [tiling window](https://i3wm.org/docs/) user interface and heavy focus on Lua, Erlang and Python.
 
 Other native [ZMTP](http://zmtp.org/) implementations are libzmq (C++), NetMQ (C#), JeroMQ (Java), libzmtp (C).
 
