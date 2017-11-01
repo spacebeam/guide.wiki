@@ -1,4 +1,4 @@
-First double check that you have [Erlang](https://packages.erlang-solutions.com/erlang/), [luajit](http://luajit.org) +  [luarocks](https://luarocks.org) and [singularity](http://singularity.lbl.gov) >= 2.4 installed.
+First double check that you have [Erlang](https://packages.erlang-solutions.com/erlang/), [LuaJIT](http://luajit.org) +  [luarocks](https://luarocks.org) and [singularity](http://singularity.lbl.gov) >= 2.4 installed.
 
 Then run this command:
 
