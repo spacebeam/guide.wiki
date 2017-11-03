@@ -1,3 +1,5 @@
+> In the name of nonsense, we refuse the conception of duality and the Aristotelian formal logic.
+
 [Nonsense Worlds](https://nonsense.ws) is an open-source multidisciplinary laboratory that conducts open research in distributed systems, artificial intelligence and high-performance computing.
 
 Our primary base is within the HPC community. However, given the fact that mostly every mobile device is a supercomputer these days our users come from a wide variety of industries.
