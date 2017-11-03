@@ -4,9 +4,8 @@ Then run this command:
 
 ``luarocks install cube-cli``
 
-Congratulations, you are jacked up and good to go!
-
 For help using cube-cli, including a list of commands, run:
 
   `$ cube-cli --help`
 
+Congratulations, you are jacked up and good to go!
