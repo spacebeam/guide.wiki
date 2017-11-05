@@ -118,7 +118,7 @@ WIKIDOC TOCXSL -->
 <!-- WIKIDOC PDFONLY
 <h1>###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
-
+# Abstract
 > In the name of nonsense, we refuse the conception of duality and the Aristotelian formal logic.
 
 [Nonsense Worlds](https://nonsense.ws) is an open-source multidisciplinary laboratory that conducts open research in distributed systems, artificial intelligence and high-performance computing.
