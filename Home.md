@@ -120,6 +120,7 @@ WIKIDOC TOCXSL -->
 WIKIDOC PDFONLY -->
 
 > - In the name of nonsense, we refuse the Aristotelian formal logic.
+
 The Computer Nonsense Guide describe both the languages and the operating system of the Computer Nonsense System completely documented by this guide.
 
 The software environment and operating-system-like parts of the system contain many things which are still in a state of flux.
