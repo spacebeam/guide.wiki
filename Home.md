@@ -125,7 +125,7 @@ The Computer Nonsense Guide describe both the languages and the operating system
 
 The software environment and operating-system-like parts of the system contain many things which are still in a state of flux.
 
-This Guide confines itself primarily to the stabler parts of the system, and does not address the window system and user interface at all.
+This Guide confines itself primarily to the stabler parts of the system, and does not address the window system, user interface and application programming interface at all.
 
 The Computer Nonsense Guide is product of the efforts of many people too numerous to list here and of the unique environment of the Nonsense Worlds Inc, Artificial Intelligence Laboratory.
 
