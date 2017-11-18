@@ -120,6 +120,13 @@ WIKIDOC TOCXSL -->
 WIKIDOC PDFONLY -->
 
 > - In the name of nonsense, we refuse the Aristotelian formal logic.
+The Computer Nonsense Guide describe both the languages and the operating system of the Computer Nonsense System completely documented by this guide.
+
+The software environment and operating-system-like parts of the system contain many things which are still in a state of flux.
+
+This Guide confines itself primarily to the stabler parts of the system, and does not address the window system and user interface at all.
+
+The Nonsense Guide is product of the efforts of many people too numerous to list here and of the unique environment of the Nonsense Worlds Inc, Artificial Intelligence Laboratory.
 
 [Nonsense Worlds](https://nonsense.ws) is an open-source multidisciplinary laboratory that conducts open research in distributed systems, artificial intelligence and high-performance computing.
 
