@@ -127,7 +127,7 @@ The software environment and operating-system-like parts contain many things whi
 
 The Computer Nonsense Guide is product of the efforts of many people too numerous to list here and of the unique environment of the Nonsense Worlds, Inc. Artificial Intelligence Laboratory.
 
-[Nonsense](https://nonsense.ws) runs an open-source multidisciplinary laboratory that conducts open research in distributed systems, artificial intelligence and high-performance computing.
+[Nonsense](https://nonsense.ws) runs an open-source multidisciplinary laboratory that conducts open research in distributed systems, tropical monkeys, artificial intelligence and high-performance computing.
 
 Our primary base is within the HPC community. However, after the fact that mostly every mobile device is a supercomputer these days our users come from a wide variety of industries.
 
