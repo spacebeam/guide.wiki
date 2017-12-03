@@ -119,7 +119,7 @@ WIKIDOC TOCXSL -->
 <h1>Abstract</h1>
 WIKIDOC PDFONLY -->
 
-> - In the name of nonsense, we refuse the Aristotelian formal logic.
+In the name of nonsense, we refuse the Aristotelian formal logic.
 
 The Computer Nonsense Guide describe both the languages and the operating system of Nonsense Worlds, Inc. Artificial Intelligence Laboratory completely documented by this guide.
 
