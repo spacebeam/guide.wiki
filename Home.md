@@ -121,7 +121,9 @@ WIKIDOC PDFONLY -->
 *My aim is: to teach you to pass from a piece of disguised nonsense to something that is patent nonsense.*
 - Ludwig Wittgenstein
 
-The Computer Nonsense Guide describe both the languages and the operating system of Nonsense Worlds, Inc. The software environment and operating-system-like parts contain many things which are still in a state of flux. This work confines itself primarily to the stabler parts of the system, and does not address the window system, user interface and application programming interface at all.
+The Computer Nonsense Guide describe both the languages and the operating system of Nonsense Worlds, Inc.
+
+The software environment and operating-system-like parts contain many things which are still in a state of flux. This work confines itself primarily to the stabler parts of the system, and does not address the window system, user interface and application programming interface at all.
 
 The Computer Nonsense Guide is product of the efforts of many people too numerous to list here and of the unique environment of the Nonsense Worlds, Inc. Artificial Intelligence Laboratory.
 
