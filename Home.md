@@ -119,18 +119,15 @@ WIKIDOC TOCXSL -->
 <h1>Abstract</h1>
 WIKIDOC PDFONLY -->
 
-> My aim is to teach you to pass from a piece of disguised nonsense to something that is patent nonsense.
-> - Ludwig Wittgenstein
-
-The guide describe both the languages and the operating system of Nonsense Worlds, Inc. Artificial Intelligence Laboratory completely documented by this document.
+The Computer Nonsense Guide describe both the languages and the operating system of Nonsense Worlds, Inc. Artificial Intelligence Laboratory completely documented by this guide.
 
 The software environment and operating-system-like parts contain many things which are still in a state of flux. This work confines itself primarily to the stabler parts of the system, and does not address the window system, user interface and application programming interface at all.
 
 The Computer Nonsense Guide is product of the efforts of many people too numerous to list here and of the unique environment of the Nonsense Worlds, Inc. Artificial Intelligence Laboratory.
 
-[Nonsense](https://nonsense.ws) runs an open-source multidisciplinary laboratory that conducts open research in distributed systems, tropical monkeys, artificial intelligence and high-performance computing.
+[Nonsense](https://nonsense.ws) runs an open-source multidisciplinary research laboratory that conducts open work on distributed systems, tropical monkeys, artificial intelligence and high-performance computing.
 
-Our primary base is within the HPC community. However, after the fact that mostly every mobile device is a supercomputer these days our users come from a wide variety of industries.
+Our primary base is within the High Performance Computing community. However, after the fact that mostly every mobile device is a supercomputer these days our users come from a wide variety of industries.
 
 **Our Mission**: Driven by [nonsense](https://nonsense.ws) we focus on multi-dimensional research providing tools inside a simple tiling window environment for play, work and science.
 
