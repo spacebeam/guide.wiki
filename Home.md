@@ -143,5 +143,5 @@ This integration enables millions of machines to communicate with [Torch](http:/
 
 We make a stable workspace that anyone can use today, at [nonsense](https://nonsense.ws) these things work together into one unified environment with native support for [Luerl](https://luerl.org) and [LFE](http://lfe.io).
 
-> My aim is: to teach you to pass from a piece of disguised nonsense to something that is patent nonsense.
-> - Ludwig Wittgenstein
+*My aim is: to teach you to pass from a piece of disguised nonsense to something that is patent nonsense.*
+- Ludwig Wittgenstein
