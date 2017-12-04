@@ -119,9 +119,10 @@ WIKIDOC TOCXSL -->
 <h1>Abstract</h1>
 WIKIDOC PDFONLY -->
 
-In the name of nonsense, we refuse the Aristotelian formal logic.
+> My aim is to teach you to pass from a piece of disguised nonsense to something that is patent nonsense.
+> - Ludwig Wittgenstein
 
-The Computer Nonsense Guide describe both the languages and the operating system of Nonsense Worlds, Inc. Artificial Intelligence Laboratory completely documented by this guide.
+The guide describe both the languages and the operating system of Nonsense Worlds, Inc. Artificial Intelligence Laboratory completely documented by this guide.
 
 The software environment and operating-system-like parts contain many things which are still in a state of flux. This work confines itself primarily to the stabler parts of the system, and does not address the window system, user interface and application programming interface at all.
 
