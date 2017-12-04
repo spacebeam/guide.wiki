@@ -142,3 +142,6 @@ You can easily talk to any other ZeroMQ socket or a more standard MPI stack on y
 This integration enables millions of machines to communicate with [Torch](http://torch.ch), [PyTorch](http://pytorch.org/), [OpenResty](http://openresty.org/), [LÖVE](https://love2d.org), [Tornado](http://www.tornadoweb.org/en/stable/), [Turbo](https://turbo.readthedocs.io/en/latest/) or your favorite [Singularity](http://singularity.lbl.gov) instance and focus around mutualism and balance inside distributed systems of [C](https://en.wikipedia.org/wiki/C_(programming_language)), [Python](http://python.org), [Lua](https://lua.org) and [BEAM](http://erlang.org) processes.
 
 We make a stable workspace that anyone can use today, at [nonsense](https://nonsense.ws) these things work together into one unified environment with native support for [Luerl](https://luerl.org) and [LFE](http://lfe.io).
+
+> My aim is: to teach you to pass from a piece of disguised nonsense to something that is patent nonsense.
+> - Ludwig Wittgenstein
