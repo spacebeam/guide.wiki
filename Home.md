@@ -135,7 +135,7 @@ Our primary base is within the High Performance Computing community. However, af
 
 **Our Goal**: Provide a distributed AI toolkit and workspace environment for machines of all ages.
 
-We build on top of [Debian](https://www.debian.org/) plus all Computer [Nonsense](https://nonsense.ws) tools like additional semi-autonomous assistant, custom [tiling window](https://i3wm.org/docs/) interface and heavy focus on Lisp, Lua, Erlang and Python.
+We build on top of [Debian](https://www.debian.org/) plus all Computer [Nonsense](https://nonsense.ws) tools like additional semi-autonomous assistant, custom [tiling window](https://i3wm.org/docs/) interface and heavy focus on Lisp 3, Lua, Erlang and Python.
 
 Other native [ZMTP](http://zmtp.org/) implementations are libzmq (C++), NetMQ (C#), JeroMQ (Java), libzmtp (C).
 
