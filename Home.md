@@ -133,7 +133,7 @@ Our primary base is within the HPC community. However, after the fact that mostl
 
 **Our Mission**: Driven by [nonsense](https://nonsense.ws) we focus on multi-dimensional research providing tools inside a simple tiling window environment for play, work and science.
 
-**Our Goal**: Provide a distributed AI toolkit and workspace environment for machines of all ages.
+**Our Goal**: Provide a distributed AI toolkit and workspace environment for decentralized machines of all ages.
 
 We build on top of [Debian](https://www.debian.org/) plus all computer [nonsense](https://nonsense.ws) tools like additional semi-autonomous assistant, custom [tiling window](https://i3wm.org/docs/) interface and heavy focus on Lisp 3, Lua, Erlang and Python.
 
