@@ -131,7 +131,7 @@ The Computer Nonsense Guide is product of the efforts of many people too numerou
 
 Our primary base is within the HPC community. However, after the fact that mostly every mobile device is a supercomputer these days our users come from a wide variety of industries.
 
-**Our Mission**: Driven by [nonsense](https://nonsense.ws) we focus on multi-dimensional research providing tools inside a simple tiling window environment for play, work and science.
+**Our Mission**: Driven by technical [nonsense](https://nonsense.ws) we focus on multi-dimensional research providing tools inside a simple tiling window environment for play, work and science.
 
 **Our Goal**: Provide a distributed AI toolkit and workspace environment for machines of all ages.
 
