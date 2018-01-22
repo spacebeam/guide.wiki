@@ -135,4 +135,4 @@ We are an open-source multidisciplinary research laboratory that conducts work o
 
 We build on top of [Debian](https://www.debian.org/) plus all computer [nonsense](https://nonsense.ws) tools like additional semi-autonomous assistant, custom [tiling window](https://i3wm.org/docs/) interface and heavy focus on Lisp 3 machines.
 
-We make a stable workspace that anyone can use today, at [nonsense](https://nonsense.ws) these things work together into one unified environment with native support for [Luerl](https://luerl.org) and [LFE](http://lfe.io).
+We make a stable workspace that anyone can use today, at [nonsense](https://nonsense.ws) these things work together into one unified environment with native support for Python 3, LuaLang and the BEAM ecosystem.
