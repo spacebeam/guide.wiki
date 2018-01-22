@@ -127,13 +127,11 @@ The software environment and operating-system-like parts contain many things whi
 
 The Computer Nonsense Guide is product of the efforts of many people too numerous to list here and of the unique environment of the Nonsense Worlds, Inc. Artificial Intelligence Laboratory.
 
-[Nonsense](https://nonsense.ws) runs an open-source multidisciplinary research laboratory that conducts open work on distributed systems, tropical monkeys, artificial intelligence and high-performance computing.
+We are an open-source multidisciplinary research laboratory that conducts work on distributed systems, augmented reality, artificial intelligence and high-performance computing.
 
-Our primary base is within the HPC community. However, after the fact that mostly every mobile device is a supercomputer these days our users come from a wide variety of industries.
+**Our Mission**: driven by technical nonsense we focus on multi-dimensional research providing tools inside a simple environment for play, work and science.
 
-**Our Mission**: Driven by technical [nonsense](https://nonsense.ws) we focus on multi-dimensional research providing tools inside a simple tiling window environment for play, work and science.
-
-**Our Goal**: Provide a distributed AI toolkit and workspace environment for machines of all ages.
+**Our Goal**: provide a distributed AI toolkit and workspace environment for machines of all ages
 
 We build on top of [Debian](https://www.debian.org/) plus all computer [nonsense](https://nonsense.ws) tools like additional semi-autonomous assistant, custom [tiling window](https://i3wm.org/docs/) interface and heavy focus on Lisp 3 machines.
 
