@@ -140,21 +140,15 @@ We make a stable workspace that anyone can use today, at [nonsense](https://nons
 ## Prerequisites
 It is assumed that the reader has done some programming and is familiar with concepts such as data types and programming language syntax.
 
-## Document conventions
-In this guide, the following terminology is used:
-
-A sequence is one or more items. For example, a clause body consists of a sequence of expressions. This means that there must be at least one expression.
-A list is any number of items. For example, an argument list can consist of zero, one, or more arguments.
-
-## Objects and functions
-An object is really a function that has no name and that gets its argument a message and then look at that message and decide what to do next.
-
-## Messages and functions
-In its pure essence message passing is a form of function calling or function calling is a form of message passing and objects are a form of function or functions are a form of objects.
-
 ## Core ideas
 In essence our concurrent model of computation compatible with the actor-model build up on the next three core ideas.
 
 - Lightweight, isolated processes where millions of processes are possible on one machine.
 - Asynchronous message passing necessary for non-blocking systems.
 - Selective receive mechanisms that allow us to ignore messages which are uninteresting now.
+
+## Objects and functions
+An object is really a function that has no name and that gets its argument a message and then look at that message and decide what to do next.
+
+## Messages and functions
+In its pure essence message passing is a form of function calling or function calling is a form of message passing and objects are a form of function or functions are a form of objects.
