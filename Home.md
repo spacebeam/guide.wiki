@@ -43,7 +43,7 @@ WIKIDOC HTMLFOOT -->
 <!-- the following WIKIDOC comments are optional -->
 
 <!-- WIKIDOC COVER
-<div class='covertitle'>The <b>Computer</b> Nonsense Guide<br><span class='generated'>Or the influence of chaos on reason! ###_WIKIDOC_GENDATE_###</span></div>
+<div class='covertitle'>The <b>Nonsense</b> Guide<br><span class='generated'>Or the influence of chaos on reason! ###_WIKIDOC_GENDATE_###</span></div>
 WIKIDOC COVER -->
 
 <!-- WIKIDOC TOCXSL
