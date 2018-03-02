@@ -121,7 +121,7 @@ WIKIDOC PDFONLY -->
 *My aim is: to teach you to pass from a piece of disguised nonsense to something that is patent nonsense.*
 - Ludwig Wittgenstein
 
-The Computer Nonsense Guide describe both the languages and the operating system of Nonsense Worlds, Inc.
+The Computer Nonsense Guide describe both the languages and the operating system nonsense.
 
 The software environment and operating-system-like parts contain many things which are still in a state of flux. This work confines itself primarily to the stabler parts of the system, and does not address the window system, user interface and application programming interface at all.
 
@@ -131,7 +131,7 @@ We are an open-source multidisciplinary research laboratory that conducts work o
 
 **Our Mission**: driven by technical nonsense we focus on multi-dimensional research providing tools inside a simple environment for play, work and science.
 
-**Our Goal**: provide a distributed AI toolkit and workspace environment for machines of all ages
+**Our Goal**: provide a distributed AI toolkit and workspace environment for machines of all ages!
 
 We build on top of [Debian](https://www.debian.org/) plus all computer [nonsense](https://nonsense.ws) tools like additional semi-autonomous assistant, custom [tiling window](https://i3wm.org/docs/) interface and heavy focus on [LFE](http://lfe.io).
 
