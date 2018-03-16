@@ -127,7 +127,7 @@ The software environment and operating-system-like parts contain many things whi
 
 This guide is product of the efforts of many people too numerous to list here and of the unique environment of the Nonsense Worlds, Inc. Artificial Intelligence Laboratory.
 
-We are an open-source multidisciplinary research laboratory that conducts work on distributed systems, augmented reality, artificial intelligence and high-performance computing.
+We are an open-source multidisciplinary research laboratory that conducts work on distributed systems, artificial intelligence and high-performance computing.
 
 **Our Mission**: driven by technical nonsense we focus on multi-dimensional research providing tools inside a simple environment for play, work and science.
 
