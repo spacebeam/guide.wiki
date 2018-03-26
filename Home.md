@@ -145,7 +145,7 @@ In essence our concurrent model of computation compatible with the actor-model b
 
 - Lightweight, isolated, millions of processes are possible on one machine.
 - Asynchronous message passing is necessary for non-blocking systems.
-- Selective receive mechanisms allow us to ignore messages which are uninteresting now.
+- Selective receive mechanisms allow you to ignore messages which are uninteresting now.
 - Message passing is a form of function calling or function calling is a form of message-passing.
 - Objets are a form of functions or functions are a form of objects.
 
