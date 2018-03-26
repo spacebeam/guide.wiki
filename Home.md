@@ -141,7 +141,7 @@ We make a stable workspace that anyone can use today, at [nonsense](https://nons
 It is assumed that the reader has done some programming and is familiar with concepts such as data types and programming language syntax.
 
 ## Core ideas
-In essence our concurrent model of computation compatible with the actor-model build up on the next three core ideas.
+In essence our model of computation is compatible with the Actor model theory we build up on the next five core ideas.
 
 - Lightweight, isolated, millions of processes are possible on one machine.
 - Asynchronous message passing is necessary for non-blocking systems.
