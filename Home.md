@@ -143,9 +143,11 @@ It is assumed that the reader has done some programming and is familiar with con
 ## Core ideas
 In essence our concurrent model of computation compatible with the actor-model build up on the next three core ideas.
 
-- Lightweight, isolated processes where millions of processes are possible on one machine.
-- Asynchronous message passing necessary for non-blocking systems.
-- Selective receive mechanisms that allow us to ignore messages which are uninteresting now.
+- Lightweight, isolated, millions of processes are possible on one machine.
+- Asynchronous message passing is necessary for non-blocking systems.
+- Selective receive mechanisms allow us to ignore messages which are uninteresting now.
+- Message passing is a form of function calling or function calling is a form of message-passing.
+- Objets are a form of function or function are a form of objects.
 
 ### Objects and functions
 An object is really a function that has no name and that gets its argument a message and then look at that message and decide what to do next.
