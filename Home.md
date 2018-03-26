@@ -147,8 +147,8 @@ In essence our concurrent model of computation compatible with the actor-model b
 - Asynchronous message passing necessary for non-blocking systems.
 - Selective receive mechanisms that allow us to ignore messages which are uninteresting now.
 
-## Objects and functions
+### Objects and functions
 An object is really a function that has no name and that gets its argument a message and then look at that message and decide what to do next.
 
-## Messages and functions
+### Messages and functions
 In its pure essence message passing is a form of function calling or function calling is a form of message passing and objects are a form of function or functions are a form of objects.
