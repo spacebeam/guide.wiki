@@ -146,7 +146,7 @@ In essence our model of computation is compatible with the Actor model theory we
 - Lightweight, isolated, millions of processes are possible on one machine.
 - Asynchronous message passing is necessary for non-blocking systems.
 - Selective receive mechanisms allow you to ignore messages which are uninteresting now.
-- Message passing is a form of function calling or function calling is a form of message-passing.
+- Message passing is a form of function calling or function calling a form of message-passing.
 - Objets are a form of functions or functions a form of objects.
 
 ### Objects and functions
