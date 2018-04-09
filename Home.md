@@ -143,7 +143,6 @@ It is assumed that the reader has done some programming and is familiar with con
 ## Core ideas
 In essence our model of computation is compatible with the Actor model theory we build up on the next five core ideas.
 
-- Lightweight, isolated, millions of processes are possible on one machine.
 - Asynchronous message passing is necessary for non-blocking systems.
 - Selective receive mechanisms allow you to ignore messages which are uninteresting now.
 - Message passing is a form of function calling or function calling a form of message-passing.
