@@ -141,9 +141,9 @@ We make a stable workspace that anyone can use today, at [nonsense](https://nons
 It is assumed that the reader has done some programming and is familiar with concepts such as data types and programming language syntax.
 
 ## Core ideas
-An object is really a function that has no name and that gets its argument a message and then look at that message and decide what to do next.
-
 - Asynchronous message passing is necessary for non-blocking systems.
 - Selective receive mechanisms allow you to ignore messages which are uninteresting now.
 - Message passing is a form of function calling or function calling a form of message-passing.
 - Objets are a form of functions or functions a form of objects.
+
+An object is really a function that has no name and that gets its argument a message and then look at that message and decide what to do next.
