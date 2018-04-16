@@ -141,7 +141,7 @@ We make a stable workspace that anyone can use today, at [nonsense](https://nons
 It is assumed that the reader has done some programming and is familiar with concepts such as data types and programming language syntax.
 
 ## Core ideas
-In essence our model of computation is compatible with Actor model theory we build up on the next core ideas.
+In essence our computations are compatible with Actor model theory we build up on the next core ideas.
 
 - Asynchronous message passing is necessary for non-blocking systems.
 - Selective receive mechanisms allow you to ignore messages which are uninteresting now.
