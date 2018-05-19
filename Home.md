@@ -118,7 +118,7 @@ WIKIDOC TOCXSL -->
 <!-- WIKIDOC PDFONLY
 <h1>Abstract</h1>
 WIKIDOC PDFONLY -->
-*We are going to teach you to pass from a piece of disguised nonsense to something that is patent nonsense.*
+*We are going to teach you to pass from a piece of disguised nonsense to patent nonsense.*
 - Team Machine
 
 The Computer Nonsense Guide describe both the languages and the nonsense operating system.
