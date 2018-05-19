@@ -129,7 +129,7 @@ This guide is product of the efforts of many people too numerous to list here an
 
 We are an open-source multidisciplinary research laboratory that conducts work on distributed systems, artificial intelligence and high-performance computing.
 
-**Our Mission**: driven by technical nonsense we focus on multi-dimensional research providing tools inside a simple unix-like workspace for play, work and science that build predictive models of the environment through observation and action.
+**Our Mission**: driven by technical nonsense we focus on multi-dimensional research providing tools inside a simple unix-like workspace for play, work and science that build information models of the environment through observation and action.
 
 **Our Goal**: provide a distributed AI toolkit and workspace environment for machines of all ages!
 
