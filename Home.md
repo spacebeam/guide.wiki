@@ -118,8 +118,8 @@ WIKIDOC TOCXSL -->
 <!-- WIKIDOC PDFONLY
 <h1>Abstract</h1>
 WIKIDOC PDFONLY -->
-*My aim is: to teach you to pass from a piece of disguised nonsense to something that is patent nonsense.*
-- Ludwig Wittgenstein
+*We are going to teach you to pass from a piece of disguised nonsense to something that is patent nonsense.*
+- Team Machine
 
 The Computer Nonsense Guide describe both the languages and the nonsense operating system.
 
