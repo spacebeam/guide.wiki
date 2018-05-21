@@ -119,15 +119,13 @@ WIKIDOC TOCXSL -->
 <h1>Abstract</h1>
 WIKIDOC PDFONLY -->
 
-This guide describe both the languages and operating system.
+This guide is product of the efforts of many people too numerous to list here and of the unique environment of Nonsense Worlds, Inc. Artificial Intelligence Laboratory.
 
 The software environment and operating-system-like parts contain many things which are still in a state of flux. This work confines itself primarily to the stabler parts of the system, and does not address the window system, user interface and application programming interfaces at all.
 
-This guide is product of the efforts of many people too numerous to list here and of the unique environment of Nonsense Worlds, Inc. Artificial Intelligence Laboratory.
-
 We are an open-source multidisciplinary research laboratory that conducts work on distributed systems, artificial intelligence and high-performance computing.
 
-**Our Mission**: driven by technical nonsense we focus on multi-dimensional research providing tools inside a simple unix-like workspace for play, work and science that build information models of the environment through observation and action.
+**Our Mission**: driven by technical nonsense we focus on multi-dimensional research providing tools inside a simple unix-like workspace for play, work and science that build information models through observation and action.
 
 **Our Goal**: provide a distributed AI toolkit and workspace environment for machines of all ages!
 
