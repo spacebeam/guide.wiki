@@ -135,11 +135,11 @@ We build on top of [Debian](https://www.debian.org/) plus all computer [nonsense
 
 We make a stable workspace that anyone can use today, at [nonsense](https://nonsense.ws) these things work together into one unified environment with native support for Python 3, LuaLang and the BEAM ecosystem.
 
-## Prerequisites
-It is assumed that the reader has done some programming and is familiar with concepts such as data types and programming language syntax.
-
 ## Core ideas
 - Asynchronous message passing is necessary for non-blocking systems.
 - Selective receive mechanisms allow you to ignore messages which are uninteresting now.
 - Message passing is a form of function calling or function calling a form of message-passing.
 - Objects are a form of functions or functions a form of objects.
+
+## Prerequisites
+It is assumed that the reader has done some programming and is familiar with concepts such as data types and programming language syntax.
