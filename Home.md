@@ -119,7 +119,7 @@ WIKIDOC TOCXSL -->
 <h1>Abstract</h1>
 WIKIDOC PDFONLY -->
 
-The Computer Nonsense Guide describe both the languages and the nonsense operating system.
+The Computer Nonsense Guide describe both the languages and operating systems.
 
 The software environment and operating-system-like parts contain many things which are still in a state of flux. This work confines itself primarily to the stabler parts of the system, and does not address the window system, user interface and application programming interfaces at all.
 
