@@ -136,10 +136,10 @@ We build on top of [Debian](https://www.debian.org/) plus all computer [nonsense
 We make a stable workspace that anyone can use today, at [nonsense](https://nonsense.ws) these things work together into one unified environment with native support for Python 3, LuaLang and the BEAM ecosystem.
 
 ## Core ideas
+- Functions are a form of objects.
 - Message passing and function calling are analogous.
 - Asynchronous message passing is necessary for non-blocking systems.
 - Selective receive allow to ignore messages uninteresting now.
-- Functions are a form of objects.
 
 ## Prerequisites
 It is assumed that the reader has done some programming and is familiar with concepts such as data types and programming language syntax.
