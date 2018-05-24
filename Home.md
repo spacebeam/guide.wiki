@@ -118,8 +118,8 @@ WIKIDOC TOCXSL -->
 <!-- WIKIDOC PDFONLY
 <h1>Abstract</h1>
 WIKIDOC PDFONLY -->
-*An object is really a function that has no name and that gets its argument a message and then look at that message and decide what to do next.*
-- Richard P. Gabriel
+*My aim is: to teach you to pass from disguised nonsense to something that is patent nonsense.*
+- Ludwig Wittgenstein
 
 This guide is product of the efforts of many people too numerous to list here and of the unique environment of Nonsense Worlds, Inc. Artificial Intelligence Laboratory.
 
