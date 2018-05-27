@@ -118,7 +118,7 @@ WIKIDOC TOCXSL -->
 <!-- WIKIDOC PDFONLY
 <h1>Abstract</h1>
 WIKIDOC PDFONLY -->
-*My aim is: to teach you to pass from disguised nonsense to something that is patent nonsense.* &mdash; Ludwig Wittgenstein
+"My aim is: to teach you to pass from disguised nonsense to something that is patent nonsense." &mdash; Ludwig Wittgenstein
 
 This guide is product of the efforts of many people too numerous to list here and of the unique environment of Nonsense Worlds, Inc. Artificial Intelligence Laboratory.
 
