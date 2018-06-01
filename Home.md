@@ -130,7 +130,7 @@ We are an open-source research laboratory that conducts multidisciplinary work o
 
 **Our Goal**: provide a distributed AI toolkit and workspace environment for machines of all ages!
 
-We make a stable workspace that anyone can use today, at [nonsense](https://nonsense.ws) these things work together into one unified environment with native support for Python 3, LuaLang and the BEAM ecosystem.
+We make a stable workspace that anyone can use today, at [nonsense](https://github.com/nonsensews) these things work together into one unified environment with native support for Python 3, LuaLang and the BEAM ecosystem.
 
 ## Core ideas
 - Functions are a form of objects.
