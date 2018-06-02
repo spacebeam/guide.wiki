@@ -133,7 +133,6 @@ We are an open-source research laboratory that conducts multidisciplinary work o
 We make a stable workspace that anyone can use today, at [nonsense](https://github.com/nonsensews) these things work together into one unified environment with native support for Python 3, LuaLang and the BEAM ecosystem.
 
 ## Core ideas
-- Plans are a form of processes (?).
 - Functions are a form of objects.
 - Message passing and function calling are analogous.
 - Asynchronous message passing is necessary for non-blocking systems.
