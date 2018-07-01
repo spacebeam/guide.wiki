@@ -126,7 +126,7 @@ The software environment and operating-system-like parts contain many things whi
 
 We are an open-source research laboratory that conducts multidisciplinary work on distributed systems, artificial intelligence and high-performance computing.
 
-**Our Mission**: we provide tools inside a simple unix-like workspace for play, work and science, building information models through observation and action.
+**Our Mission**: provide tools inside a simple unix-like workspace for play, work and science, building information models through observation and action.
 
 **Our Goal**: a distributed AI toolkit and workspace environment for machines of all ages!
 
