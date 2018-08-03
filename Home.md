@@ -124,7 +124,7 @@ This guide is product of the efforts of many people too numerous to list here an
 
 The software environment and operating-system-like parts contain many things which are still in a state of flux. This work confines itself primarily to the stabler parts of the system, and does not address the window system, user interface and application programming interfaces at all.
 
-We are an open-source research laboratory that conducts multidisciplinary work on distributed systems, artificial intelligence and high-performance computing.
+We are an open-source research community that conducts multidisciplinary work on distributed systems, artificial intelligence and high-performance computing.
 
 **Our Mission**: provide tools inside a simple unix-like workspace for play, work and science, building information models through observation and action.
 
