@@ -130,7 +130,7 @@ We are an open-source research & development community that conducts multidiscip
 
 **Our Goal**: a distributed AI toolkit and workspace environment for machines of all ages!
 
-We make a stable workspace that anyone can use today, at [Space Beam](https://github.com/spacebeam) these things work together into one unified environment with native support for Python 3, LuaLang and the BEAM ecosystem.
+We make a stable [Debian](https://capuchino.org) workspace that anyone can use today, at [Space Beam](https://github.com/spacebeam) these things work together into one unified environment with native support for Python 3, LuaLang and the BEAM ecosystem.
 
 ## Core ideas
 - Functions are a form of objects.
