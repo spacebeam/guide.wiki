@@ -126,7 +126,7 @@ The software environment and operating-system-like parts contain many things whi
 
 We are an open-source research & development community that conducts multidisciplinary work on distributed systems, artificial intelligence and high-performance computing.
 
-**Our Mission**: provide tools inside a simple workspace for play, work and science through observation and action.
+**Our Mission**: is provide tools inside a simple workspace for play, work and science through observation and action.
 
 **Our Goal**: a distributed AI toolkit and workspace environment for machines of all ages!
 
