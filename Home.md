@@ -122,7 +122,7 @@ WIKIDOC PDFONLY -->
 
 This guide is product of the efforts of many people too numerous to list here and of the unique environment of the [Space Beam](https://spacebeam.org) Community.
 
-The software environment and operating-system-like parts contain many things which are still in a state of flux. This work confines itself primarily to the stabler parts of the system, and does not address the window system, user interface and application programming interfaces at all.
+The software environment and operating-system-like parts contain many things which are still in a state of flux. This work confines itself primarily to the stabler parts of the system, and does not address the window system, user interface or application programming interfaces at all.
 
 We are an open-source research & development community that conducts multidisciplinary work on distributed systems, artificial intelligence and high-performance computing.
 
