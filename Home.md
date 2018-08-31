@@ -139,4 +139,4 @@ We make a custom [Debian workspace](https://capuchino.org) that anyone can use t
 - Selective receive allow to ignore messages uninteresting now.
 
 ## Prerequisites
-It is assumed that the reader has done some programming and is familiar with concepts such as data types and programming language syntax.
+It is assumed that the reader has done some programming and is familiar with data types and programming language syntax.
