@@ -121,15 +121,15 @@ WIKIDOC PDFONLY -->
 
 This guide is product of the efforts of many people too numerous to list here and the unique environment of our distributed open-source community.
 
-The software environment and operating-system-like parts contain many things which are still in a state of flux. This work confines itself primarily to the stabler parts of the system, and does not address the window system, user interface or application programming interfaces at all.
+The work presented here confines itself primarily to the stabler parts of the system, and does not address the window system, user interface or application programming interfaces at all.
 
 We are an open-source research & development community that conducts multidisciplinary work on distributed systems, artificial intelligence and high-performance computing.
 
-**Our Mission**: is provide tools inside a simple workspace for play, work and science through observation and action.
+**Our Mission**: is provide tools inside a simple workspace for play, work and science.
 
 **Our Goal**: a distributed AI toolkit and workspace environment for machines of all ages!
 
-We make a custom [Debian workspace](https://capuchino.org) that anyone can use today, [these things](https://github.com/spacebeam) work together with native support for Python 3, LuaLang and BEAM ecosystem.
+We built in top of a custom [Debian workspace](https://capuchino.org) and Singularity containers that anyone can use today, in our system [these things](https://github.com/spacebeam) work together with native support for Python 3, LuaLang and BEAM ecosystem.
 
 ## Core ideas
 - Functions are a form of objects.
