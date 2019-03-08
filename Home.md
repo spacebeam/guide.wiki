@@ -126,11 +126,11 @@ The work presented here confines itself primarily to the stabler parts of the sy
 
 We are an open-source research & development community that conducts multidisciplinary work on distributed systems, artificial intelligence and high-performance computing.
 
-**Our Mission**: is provide tools inside a simple workspace for play, work and science!
+**Our Mission**: provide tools inside a simple workspace for play, work and science!
 
 **Our Goal**: a distributed AI toolkit and workspace environment for machines of all ages.
 
-We offer a custom [Debian workspace](https://github.com/spacebeam) and a set of Singularity containers that anyone can use today, [these things](https://github.com/spacebeam) work together with native support for Python 3, LuaLang and BEAM ecosystem.
+We offer a custom [Debian workspace](https://github.com/spacebeam) and a set of Singularity containers that anyone can use today, [these things](https://github.com/spacebeam) work together with native support for Python 3, Lua and the Erlang ecosystem.
 
 ## Core ideas
 - Functions are a form of objects.
