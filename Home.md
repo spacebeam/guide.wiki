@@ -137,3 +137,16 @@ We offer a custom [Debian workspace](https://github.com/spacebeam) and a set of 
 - Message passing and function calling are analogous.
 - Asynchronous message passing is necessary for non-blocking systems.
 - Selective receive allow to ignore messages uninteresting now.
+
+## Getting started
+Please make sure that your Debian system have the latest release of Erlang, LuaJIT (with luarocks) and Singularity installed.
+
+### Installation
+Then run this command:
+
+`luarocks install package`
+For help using the spacebeam package, including a list of commands, run:
+
+`$ pkg --help`
+
+Congratulations, you are jacked up and good to go!
