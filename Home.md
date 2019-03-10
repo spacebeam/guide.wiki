@@ -130,7 +130,7 @@ We are an open-source research & development community that conducts multidiscip
 
 **Our Goal**: a distributed AI toolkit and workspace environment for machines of all ages.
 
-We offer a custom [Debian workspace](https://github.com/spacebeam) and a set of Singularity containers that anyone can use today, [these things](https://github.com/spacebeam) work together with native support for Python, Lua and Erlang.
+We offer a custom Debian stable and a set of containers with native support for Python, Lua and Erlang ecosystems unified within our quasi-opportunistic blackboard; installation, consulting and support is also available from members of the community.
 
 ## Core ideas
 - Functions are a form of objects.
@@ -145,6 +145,7 @@ Please make sure that your Debian system have the latest release of Erlang, LuaJ
 Then run this command:
 
 `luarocks install package`
+
 For help using the spacebeam package, including a list of commands, run:
 
 `$ pkg --help`
