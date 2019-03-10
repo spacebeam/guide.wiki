@@ -43,7 +43,7 @@ WIKIDOC HTMLFOOT -->
 <!-- the following WIKIDOC comments are optional -->
 
 <!-- WIKIDOC COVER
-<div class='covertitle'>The Computer <b>Nonsense</b> Guide<br><span class='generated'>The Fall of Church-Turing Machines ###_WIKIDOC_GENDATE_###</span></div>
+<div class='covertitle'>The Computer Nonsense Guide<br><span class='generated'>The hive cluster is under attack! ###_WIKIDOC_GENDATE_###</span></div>
 WIKIDOC COVER -->
 
 <!-- WIKIDOC TOCXSL
