@@ -126,7 +126,9 @@ The work presented here confines itself primarily to the stabler parts of the sy
 
 We are an open-source research & development community that conducts multidisciplinary work on distributed systems, artificial intelligence and high-performance computing.
 
-There are countless different kinds of use of all the things we call "signs", "words", "sentences". And this diversity is not something fixed, given once for all; but new types of language-games come into existence and others become obsolete and get forgotten. We can get a rough picture of this from the changes in mathematics.
+There are countless different kinds of use of all the things we call "signs", "words", "sentences". And this diversity is not something fixed, given once for all; but new types of language-games come into existence and others become obsolete and get forgotten. 
+
+We can get a rough picture of this from the changes in mathematics.
 
 **Our Mission**: provide tools inside a simple workspace for play, work and science!
 
