@@ -132,7 +132,7 @@ There are countless different kinds of use of all the things we call "signs", "w
 
 **Our Goal**: a distributed AI toolkit and workspace environment for machines of all ages.
 
-We offer a custom Debian stable release and a set of Singularity containers with native support for Python, Lua and Erlang ecosystems unified within our quasi-opportunistic blackboard system; installation, consulting and support is also available from community members.
+We offer a custom Debian stable release and a set of Singularity containers with native support for Python 3, Lua and Erlang ecosystems unified within our quasi-opportunistic blackboard system; installation, consulting and support is also available from community members.
 
 ## Core ideas
 - Functions are a form of objects.
