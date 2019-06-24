@@ -148,7 +148,7 @@ Then run this command:
 
 `luarocks install package`
 
-For help using the spacebeam package, including a list of commands, run:
+For help using Spacebeam's package, including a list of commands, run:
 
 `$ pkg --help`
 
