@@ -141,7 +141,7 @@ We offer a custom Debian stable release and a set of Singularity Linux® contain
 - Selective receive allow to ignore messages uninteresting now.
 
 ## Getting started
-Please make sure that your system have the latest release of Erlang, LuaJIT (with luarocks) and Singularity installed.
+You need the latest release of Erlang, LuaJIT (with luarocks) and Singularity installed.
 
 ### Installation
 Then run this command:
