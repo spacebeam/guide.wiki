@@ -132,7 +132,7 @@ There are countless different kinds of use of all the things we call "signs", "w
 
 **Our Goal**: a distributed AI toolkit and workspace environment for machines of all ages.
 
-We offer a custom Debian stable release and a set of Singularity Linux® containers with native support for Python 3, Lua and Erlang ecosystems unified within a quasi-opportunistic blackboard system; installation, consulting and support is also available from community members.
+Spacebeam is an custom Debian stable (x86_64) distribution that enables end users easily build computational clusters, grid endpoints and visualization on tiled-displays; installation and support is also available from community members.
 
 ## Core ideas
 - Functions are a form of objects.
@@ -146,10 +146,10 @@ Your system need the latest release of Erlang, LuaJIT (with luarocks) and Singul
 ### Installation
 Then run this command:
 
-`luarocks install package`
+`luarocks install experience`
 
-For help using Spacebeam's package, including a list of commands, run:
+For help, including a list of commands, run:
 
-`$ pkg --help`
+`$ exp --help`
 
 Congratulations, you are jacked up and good to go!
