@@ -128,8 +128,6 @@ Spacebeam offers a custom Debian stable (x86_64) distribution that enables easil
 
 We are an open-source research & development community that conducts multidisciplinary work on distributed systems, artificial intelligence and high-performance computing.
 
-There are countless different kinds of use of all the things we call "signs", "words", "sentences". And this diversity is not something fixed, given once for all; but new types of language-games come into existence and others become obsolete and get forgotten.
-
 **Our Mission**: provide tools inside a simple workspace for play, work and science!
 
 **Our Goal**: a distributed AI toolkit and workspace environment for machines of all ages.
