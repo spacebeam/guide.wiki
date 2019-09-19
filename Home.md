@@ -124,7 +124,7 @@ This guide is product of the efforts of many people too numerous to list here an
 
 The work presented here confines itself primarily to the stabler parts of the system, and does not address the window system, user interface or application programming interfaces at all.
 
-Spacebeam offers a custom Debian stable (x86_64) distribution that enables end users easily build computational clusters, grid endpoints and visualization on tiled-displays; installation, consulting, and support is also available from community members.
+Spacebeam offers a custom Debian stable (x86_64) distribution that enables easily build computational clusters, grid endpoints and visualization on tiled-displays; installation, consulting, and support is also available from community members.
 
 We are an open-source research & development community that conducts multidisciplinary work on distributed systems, artificial intelligence and high-performance computing.
 
