@@ -122,7 +122,7 @@ WIKIDOC PDFONLY -->
 
 This guide is product of the efforts of many people too numerous to list here and the unique environment of our  open-source community.
 
-The work presented here confines itself primarily to the stabler parts of the system, and does not address the window system, user interface or application programming interfaces at all.
+The document confines itself primarily to the stabler parts of the system, and does not address the window system, user interface or application programming interfaces at all.
 
 Spacebeam offers a custom Debian (x86_64) distribution that enables easily build computational clusters, grid endpoints and visualization on tiled-displays; installation, consulting and support is also available from community members.
 
