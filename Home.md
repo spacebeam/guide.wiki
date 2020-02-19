@@ -126,11 +126,11 @@ The work presented here confines itself primarily to the stabler parts of the sy
 
 Spacebeam offers a custom Debian (x86_64) distribution that enables easily build computational clusters, grid endpoints and visualization on tiled-displays; installation, consulting and support is also available from community members.
 
-We are an open-source research & development community that conducts multidisciplinary work on distributed systems, artificial intelligence and high-performance computing.
+We are a multidisciplinary open-source research & development community that conducts work on distributed systems, artificial intelligence and high-performance computing.
 
 **Our Mission**: provide tools inside a simple workspace for play, work and science!
 
-**Our Goal**: a distributed AI toolkit and workspace environment for machines of all ages.
+**Our Goal**: a distributed workspace environment and AI toolkit for machines of all ages.
 
 ## Core ideas
 - Functions are a form of objects.
