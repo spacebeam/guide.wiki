@@ -124,7 +124,7 @@ This guide is product of the efforts of many people too numerous to list here an
 
 The document confines itself primarily to the stabler parts of the system, and does not address the window system, user interface or application programming interfaces at all.
 
-Spacebeam offers Luna a custom Debian (x86_64) distribution that enables easily build Linux clusters, grid endpoints and visualization on tiled-displays; installation, consulting and support is also available from community members.
+Spacebeam offers Luna a custom Debian (x86_64) distribution that enables easily build Linux clusters, grid endpoints and visualization on tiled-displays; installation, consulting and support is also available.
 
 We are a multidisciplinary open-source research & development community that conducts work on distributed systems, artificial intelligence and high-performance computing.
 
