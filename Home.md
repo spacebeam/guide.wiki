@@ -135,7 +135,7 @@ We are a multidisciplinary open-source research & development community that con
 ## Core ideas
 - Functions are a form of objects.
 - Message passing and function calling are analogous.
-- Asynchronous message passing is necessary for non-blocking.
+- Asynchronous message passing is necessary for non-blocking systems.
 - Selective receive allow to ignore messages uninteresting now.
 
 ## Getting started
