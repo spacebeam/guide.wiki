@@ -145,10 +145,10 @@ Your system need the latest release of Erlang, LuaJIT (with luarocks) and Singul
 ### Installation
 Then run this command:
 
-`luarocks install experience`
+`luarocks install luna`
 
 For help, including a list of commands, run:
 
-`$ exp --help`
+`$ luna --help`
 
 Congratulations, you are jacked up and good to go!
