@@ -130,7 +130,7 @@ We are a multidisciplinary open-source research & development community that con
 
 **Our Mission**: provide tools inside a simple workspace for play, work and science!
 
-**Our Goal**: a distributed workspace environment and AI toolkit for machines of all ages.
+**Our Goal**: a distributed workspace environment for machines of all ages.
 
 ## Computer Language-games
 
