@@ -133,7 +133,6 @@ We are a multidisciplinary open-source research & development community that con
 **Our Goal**: a distributed workspace environment for machines of all ages.
 
 ## Core ideas
-- Let it crash!
 - Functions are a form of objects.
 - Message passing and function calling are analogous.
 - Asynchronous message passing is necessary for non-blocking systems.
