@@ -120,7 +120,7 @@ WIKIDOC TOCXSL -->
 WIKIDOC PDFONLY -->
 "An object is really a function that has no name and that gets its argument a message and then look at that message and decide what to do next." &mdash; Richard P. Gabriel
 
-This guide is product of the efforts of many people too numerous to list here and the unique environment of our  open-source community.
+This guide is product of the efforts of many people too numerous to list here and the unique environment of our community.
 
 The document confines itself primarily to the stabler parts of the system, and does not address the window system, user interface or application programming interfaces at all.
 
